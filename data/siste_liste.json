@@ -2,17 +2,25 @@
   "HUNT.OL": {
     "score": 7,
     "oppfyller": true,
-    "status": "⚪",
-    "pris": 20.65,
+    "status": "🟢",
+    "pris": 23.55,
     "rs": 99,
-    "pivot": NaN
+    "pivot": 21.95
+  },
+  "TEKNA.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🟢",
+    "pris": 7.38,
+    "rs": 97,
+    "pivot": 7.0
   },
   "OKEA.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "🟡",
-    "pris": 48.7,
-    "rs": 96,
+    "pris": 48.95,
+    "rs": 95,
     "pivot": 47.6
   },
   "NKR.OL": {
@@ -20,14 +28,14 @@
     "oppfyller": true,
     "status": "⚪",
     "pris": 21.5,
-    "rs": 95,
+    "rs": 94,
     "pivot": NaN
   },
   "MEDI.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "🔵",
-    "pris": 346.0,
+    "pris": 354.0,
     "rs": 93,
     "pivot": 313.44
   },
@@ -35,39 +43,31 @@
     "score": 7,
     "oppfyller": true,
     "status": "🟡",
-    "pris": 28.55,
-    "rs": 93,
+    "pris": 29.1,
+    "rs": 92,
     "pivot": 27.3
+  },
+  "SMOP.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 56.4,
+    "rs": 92,
+    "pivot": NaN
   },
   "AKVA.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 159.5,
-    "rs": 92,
+    "pris": 160.0,
+    "rs": 91,
     "pivot": NaN
   },
   "ENDUR.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 141.6,
-    "rs": 91,
-    "pivot": NaN
-  },
-  "SMOP.OL": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 53.8,
-    "rs": 91,
-    "pivot": NaN
-  },
-  "SNTIA.OL": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 93.3,
+    "pris": 141.2,
     "rs": 90,
     "pivot": NaN
   },
@@ -75,216 +75,256 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 867.0,
+    "pris": 875.0,
     "rs": 90,
     "pivot": NaN
   },
-  "CAMBI.OL": {
+  "AUTO.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🟢",
+    "pris": 16.49,
+    "rs": 89,
+    "pivot": 16.4
+  },
+  "SNTIA.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 24.9,
-    "rs": 89,
-    "pivot": NaN
+    "pris": 93.9,
+    "rs": 88,
+    "pivot": 95.0
   },
   "WWI.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "🟡",
-    "pris": 899.0,
+    "pris": 920.0,
     "rs": 88,
     "pivot": 895.34
+  },
+  "GOD.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 15.0,
+    "rs": 87,
+    "pivot": 15.55
+  },
+  "VEI.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 234.0,
+    "rs": 86,
+    "pivot": NaN
   },
   "ELMRA.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
     "pris": 46.75,
-    "rs": 87,
+    "rs": 85,
     "pivot": NaN
   },
-  "VEI.OL": {
+  "CAMBI.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 233.0,
-    "rs": 87,
+    "pris": 24.8,
+    "rs": 84,
     "pivot": NaN
   },
-  "AUTO.OL": {
+  "CMBTO.OL": {
     "score": 7,
     "oppfyller": true,
-    "status": "⚪",
-    "pris": 15.96,
-    "rs": 86,
-    "pivot": 16.4
+    "status": "🟢",
+    "pris": 175.4,
+    "rs": 84,
+    "pivot": 167.8
   },
   "KID.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "🟡",
-    "pris": 152.0,
-    "rs": 84,
+    "pris": 153.0,
+    "rs": 83,
     "pivot": 150.02
-  },
-  "GOD.OL": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 14.3,
-    "rs": 82,
-    "pivot": 15.55
   },
   "KCC.OL": {
     "score": 7,
     "oppfyller": true,
-    "status": "⚪",
-    "pris": 109.4,
+    "status": "🟡",
+    "pris": 111.0,
     "rs": 79,
     "pivot": 109.8
-  },
-  "NONG.OL": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🔵",
-    "pris": 182.82,
-    "rs": 79,
-    "pivot": 179.08
   },
   "DOFG.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "🟢",
-    "pris": 137.8,
-    "rs": 76,
+    "pris": 139.8,
+    "rs": 78,
     "pivot": 135.6
   },
-  "SB1NO.OL": {
+  "SOFF.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 233.0,
-    "rs": 75,
-    "pivot": NaN
+    "pris": 69.1,
+    "rs": 78,
+    "pivot": 72.0
   },
   "BONHR.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "🔵",
-    "pris": 284.5,
-    "rs": 74,
+    "pris": 288.0,
+    "rs": 77,
     "pivot": 271.0
+  },
+  "SB1NO.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 236.0,
+    "rs": 76,
+    "pivot": NaN
+  },
+  "PNOR.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 12.16,
+    "rs": 74,
+    "pivot": NaN
+  },
+  "NONG.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🔵",
+    "pris": 181.02,
+    "rs": 73,
+    "pivot": 179.08
+  },
+  "PLSV.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🟢",
+    "pris": 53.4,
+    "rs": 73,
+    "pivot": 52.2
   },
   "BRUT.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
     "pris": 57.0,
-    "rs": 74,
+    "rs": 72,
     "pivot": 57.8
-  },
-  "PLSV.OL": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 51.0,
-    "rs": 71,
-    "pivot": NaN
-  },
-  "DNB.OL": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 326.4,
-    "rs": 69,
-    "pivot": NaN
   },
   "STB.OL": {
     "score": 7,
     "oppfyller": true,
     "status": "🔵",
-    "pris": 201.0,
-    "rs": 66,
+    "pris": 201.2,
+    "rs": 65,
     "pivot": 196.0
   },
-  "ZAP.OL": {
-    "score": 6,
-    "oppfyller": false,
+  "RING.OL": {
+    "score": 7,
+    "oppfyller": true,
     "status": "⚪",
-    "pris": 57.3,
-    "rs": 97,
-    "pivot": NaN
+    "pris": 449.0,
+    "rs": 59,
+    "pivot": 457.0
+  },
+  "BEWI.OL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 19.24,
+    "rs": 55,
+    "pivot": 20.1
   },
   "OET.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 794.0,
+    "pris": 803.0,
     "rs": 96,
     "pivot": 844.61
+  },
+  "ZAP.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 57.7,
+    "rs": 96,
+    "pivot": NaN
   },
   "NCOD.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 18.4,
+    "pris": 18.95,
     "rs": 95,
+    "pivot": NaN
+  },
+  "PLT.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 13.76,
+    "rs": 94,
     "pivot": NaN
   },
   "FRO.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "🟡",
-    "pris": 469.0,
-    "rs": 92,
+    "pris": 464.8,
+    "rs": 91,
     "pivot": 456.0
-  },
-  "BWLPG.OL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 224.2,
-    "rs": 89,
-    "pivot": NaN
   },
   "SUBC.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "🟡",
-    "pris": 344.8,
-    "rs": 86,
+    "pris": 355.0,
+    "rs": 89,
     "pivot": 325.0
+  },
+  "BWLPG.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 225.6,
+    "rs": 86,
+    "pivot": NaN
+  },
+  "WAWI.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 163.3,
+    "rs": 85,
+    "pivot": 177.9
   },
   "AKBM.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
     "pris": 122.0,
-    "rs": 85,
+    "rs": 83,
     "pivot": NaN
-  },
-  "CMBTO.OL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 173.6,
-    "rs": 85,
-    "pivot": 167.8
-  },
-  "WAWI.OL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 159.6,
-    "rs": 84,
-    "pivot": 177.9
   },
   "HAFNI.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 88.05,
-    "rs": 83,
+    "pris": 88.2,
+    "rs": 82,
     "pivot": NaN
   },
   "HEX.OL": {
@@ -292,14 +332,14 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 11.41,
-    "rs": 82,
+    "rs": 81,
     "pivot": NaN
   },
   "DNO.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 20.12,
+    "pris": 20.4,
     "rs": 80,
     "pivot": NaN
   },
@@ -307,32 +347,32 @@
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 379.9,
-    "rs": 80,
+    "pris": 387.7,
+    "rs": 79,
     "pivot": NaN
   },
   "HSHP.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 153.2,
+    "pris": 156.2,
     "rs": 77,
     "pivot": 157.78
-  },
-  "SOFF.OL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 67.5,
-    "rs": 75,
-    "pivot": NaN
   },
   "STECH.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 95.0,
-    "rs": 73,
+    "pris": 96.8,
+    "rs": 76,
+    "pivot": NaN
+  },
+  "NOHAL.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 27.0,
+    "rs": 72,
     "pivot": NaN
   },
   "INSTA.OL": {
@@ -340,167 +380,183 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 4.8,
-    "rs": 72,
-    "pivot": 5.0
-  },
-  "NOHAL.OL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 26.4,
     "rs": 70,
-    "pivot": NaN
-  },
-  "OMDA.OL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 44.0,
-    "rs": 69,
-    "pivot": NaN
-  },
-  "B2I.OL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "🔵",
-    "pris": 24.15,
-    "rs": 68,
-    "pivot": 23.35
+    "pivot": 5.0
   },
   "AFK.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 184.5,
-    "rs": 67,
+    "pris": 183.0,
+    "rs": 69,
     "pivot": 190.5
+  },
+  "B2I.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "🔵",
+    "pris": 24.6,
+    "rs": 66,
+    "pivot": 23.35
+  },
+  "DNB.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 325.1,
+    "rs": 64,
+    "pivot": NaN
   },
   "MING.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 221.0,
-    "rs": 67,
+    "pris": 220.4,
+    "rs": 63,
     "pivot": 223.0
   },
-  "SKUE.OL": {
+  "OMDA.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 355.95,
-    "rs": 61,
+    "pris": 44.3,
+    "rs": 63,
     "pivot": NaN
   },
   "AFG.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 201.0,
-    "rs": 59,
+    "pris": 203.5,
+    "rs": 61,
     "pivot": 205.41
+  },
+  "SBNOR.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 205.4,
+    "rs": 60,
+    "pivot": NaN
+  },
+  "PPG.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "🔵",
+    "pris": 106.5,
+    "rs": 54,
+    "pivot": 105.99
   },
   "HELG.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "🟢",
-    "pris": 178.98,
-    "rs": 57,
+    "pris": 176.0,
+    "rs": 52,
     "pivot": 175.98
   },
-  "SOAG.OL": {
+  "SNOR.OL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 458.5,
-    "rs": 54,
-    "pivot": 476.0
+    "pris": 185.5,
+    "rs": 49,
+    "pivot": NaN
+  },
+  "ELK.OL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 32.62,
+    "rs": 47,
+    "pivot": 32.7
   },
   "IDEX.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 11.15,
+    "pris": 10.9,
     "rs": 97,
-    "pivot": NaN
-  },
-  "PLT.OL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 13.24,
-    "rs": 94,
-    "pivot": NaN
-  },
-  "CONTX.OL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 4.3,
-    "rs": 81,
     "pivot": NaN
   },
   "HAUTO.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 155.7,
-    "rs": 81,
+    "pris": 159.8,
+    "rs": 82,
     "pivot": 182.31
   },
   "KOG.OL": {
     "score": 5,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 356.3,
-    "rs": 78,
+    "status": "🟢",
+    "pris": 363.7,
+    "rs": 80,
     "pivot": 360.1
+  },
+  "CONTX.OL": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 4.2,
+    "rs": 71,
+    "pivot": NaN
   },
   "VTURA.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 30.9,
-    "rs": 73,
+    "pris": 30.5,
+    "rs": 71,
     "pivot": 34.7
   },
   "ODL.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 102.4,
-    "rs": 68,
-    "pivot": NaN
-  },
-  "SAGA.OL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 1.66,
-    "rs": 65,
-    "pivot": 1.56
-  },
-  "PEXIP.OL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 73.6,
-    "rs": 64,
+    "pris": 104.4,
+    "rs": 70,
     "pivot": NaN
   },
   "SOMA.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 27.3,
-    "rs": 64,
+    "pris": 27.55,
+    "rs": 68,
     "pivot": NaN
   },
   "NTI.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 1.15,
-    "rs": 63,
+    "pris": 1.17,
+    "rs": 67,
+    "pivot": NaN
+  },
+  "PEXIP.OL": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 74.6,
+    "rs": 67,
+    "pivot": NaN
+  },
+  "SAGA.OL": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "🔵",
+    "pris": 1.66,
+    "rs": 65,
+    "pivot": 1.56
+  },
+  "NORAM.OL": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 42.65,
+    "rs": 58,
     "pivot": NaN
   },
   "PEN.OL": {
@@ -508,87 +564,55 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 28.55,
-    "rs": 60,
+    "rs": 58,
     "pivot": NaN
   },
   "VAR.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 44.01,
-    "rs": 59,
-    "pivot": NaN
-  },
-  "SBNOR.OL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 204.0,
-    "rs": 58,
+    "pris": 44.0,
+    "rs": 57,
     "pivot": NaN
   },
   "GJF.OL": {
     "score": 5,
     "oppfyller": false,
-    "status": "🟡",
-    "pris": 285.6,
-    "rs": 57,
-    "pivot": 276.0
-  },
-  "NORAM.OL": {
-    "score": 5,
-    "oppfyller": false,
     "status": "⚪",
-    "pris": 41.95,
+    "pris": 281.8,
     "rs": 56,
-    "pivot": NaN
-  },
-  "RING.OL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 440.0,
-    "rs": 56,
-    "pivot": 457.0
-  },
-  "ATEA.OL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 166.6,
-    "rs": 54,
-    "pivot": 171.3
-  },
-  "BNOR.OL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 507.0,
-    "rs": 53,
-    "pivot": NaN
+    "pivot": 285.0
   },
   "MORG.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 111.8,
-    "rs": 52,
+    "pris": 112.0,
+    "rs": 53,
     "pivot": 115.98
   },
-  "ROGS.OL": {
+  "SKUE.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 149.98,
-    "rs": 52,
-    "pivot": 154.0
+    "pris": 341.0,
+    "rs": 50,
+    "pivot": 359.0
   },
-  "SNOR.OL": {
+  "SOAG.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 185.0,
-    "rs": 51,
+    "pris": 448.1,
+    "rs": 49,
+    "pivot": 476.0
+  },
+  "BNOR.OL": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 508.0,
+    "rs": 48,
     "pivot": NaN
   },
   "CADLR.OL": {
@@ -596,30 +620,22 @@
     "oppfyller": false,
     "status": "🟢",
     "pris": 58.05,
-    "rs": 48,
-    "pivot": 61.9
-  },
-  "BEWI.OL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 18.64,
     "rs": 46,
-    "pivot": 20.1
+    "pivot": 61.9
   },
   "AKRBP.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 310.5,
-    "rs": 44,
+    "pris": 315.2,
+    "rs": 42,
     "pivot": NaN
   },
   "SWON.OL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 97.1,
+    "pris": 95.8,
     "rs": 36,
     "pivot": 104.6
   },
@@ -627,63 +643,55 @@
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 8.78,
+    "pris": 8.41,
     "rs": 98,
     "pivot": 11.78
-  },
-  "ONCIN.OL": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 67.0,
-    "rs": 76,
-    "pivot": NaN
-  },
-  "NOD.OL": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 177.0,
-    "rs": 71,
-    "pivot": 183.5
   },
   "SOFTX.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
     "pris": 0.09,
-    "rs": 70,
+    "rs": 75,
     "pivot": NaN
   },
   "TGS.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 133.4,
-    "rs": 65,
+    "pris": 134.5,
+    "rs": 69,
     "pivot": NaN
   },
-  "PNOR.OL": {
+  "ONCIN.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 11.24,
-    "rs": 63,
+    "pris": 67.2,
+    "rs": 66,
     "pivot": NaN
+  },
+  "NOD.OL": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 173.4,
+    "rs": 62,
+    "pivot": 183.5
   },
   "SATS.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 46.05,
-    "rs": 62,
+    "pris": 46.15,
+    "rs": 61,
     "pivot": NaN
   },
   "MOWI.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "🔵",
-    "pris": 228.0,
+    "pris": 226.2,
     "rs": 60,
     "pivot": 208.4
   },
@@ -691,56 +699,72 @@
     "score": 4,
     "oppfyller": false,
     "status": "🟡",
-    "pris": 206.8,
-    "rs": 58,
+    "pris": 208.3,
+    "rs": 59,
     "pivot": 205.55
+  },
+  "ATEA.OL": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 165.8,
+    "rs": 55,
+    "pivot": 171.3
   },
   "SEA1.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 25.65,
-    "rs": 55,
-    "pivot": NaN
+    "pris": 25.95,
+    "rs": 54,
+    "pivot": 26.0
+  },
+  "ROGS.OL": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 148.5,
+    "rs": 51,
+    "pivot": 154.0
   },
   "SALM.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 578.5,
-    "rs": 48,
+    "pris": 576.5,
+    "rs": 51,
     "pivot": 594.0
+  },
+  "AKSO.OL": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 36.26,
+    "rs": 43,
+    "pivot": NaN
   },
   "CLOUD.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 12.86,
-    "rs": 44,
+    "pris": 12.9,
+    "rs": 41,
     "pivot": 13.4
   },
   "MPCC.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 22.25,
-    "rs": 43,
-    "pivot": NaN
-  },
-  "AKSO.OL": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 35.84,
-    "rs": 42,
+    "pris": 22.3,
+    "rs": 40,
     "pivot": NaN
   },
   "BWE.OL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 49.5,
-    "rs": 38,
+    "pris": 50.5,
+    "rs": 39,
     "pivot": NaN
   },
   "SNI.OL": {
@@ -748,103 +772,95 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 321.0,
-    "rs": 38,
+    "rs": 37,
     "pivot": 353.93
+  },
+  "2020.OL": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 46.22,
+    "rs": 98,
+    "pivot": NaN
   },
   "NSKOG.OL": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 37.1,
-    "rs": 78,
+    "pris": 37.45,
+    "rs": 74,
     "pivot": 37.65
   },
   "STRO.OL": {
     "score": 3,
     "oppfyller": false,
-    "status": "🔵",
-    "pris": 10.9,
-    "rs": 62,
-    "pivot": 10.05
+    "status": "⚪",
+    "pris": 11.0,
+    "rs": 64,
+    "pivot": NaN
   },
-  "ORK.OL": {
+  "PROT.OL": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "🟡",
+    "pris": 492.2,
+    "rs": 52,
+    "pivot": 484.0
+  },
+  "KIT.OL": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 105.4,
-    "rs": 50,
-    "pivot": 107.0
+    "pris": 89.8,
+    "rs": 48,
+    "pivot": 94.05
+  },
+  "AUSS.OL": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "🔵",
+    "pris": 87.7,
+    "rs": 45,
+    "pivot": 83.8
+  },
+  "NAPA.OL": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 37.85,
+    "rs": 44,
+    "pivot": NaN
+  },
+  "BOUV.OL": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 50.3,
+    "rs": 43,
+    "pivot": NaN
   },
   "OTL.OL": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
     "pris": 61.2,
-    "rs": 47,
-    "pivot": NaN
-  },
-  "PROT.OL": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 484.8,
-    "rs": 47,
-    "pivot": NaN
-  },
-  "AUSS.OL": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "🔵",
-    "pris": 87.2,
-    "rs": 46,
-    "pivot": 83.8
-  },
-  "BOUV.OL": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 50.5,
-    "rs": 45,
-    "pivot": NaN
-  },
-  "ELK.OL": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 31.32,
-    "rs": 42,
-    "pivot": 32.7
-  },
-  "ANDF.OL": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 28.7,
     "rs": 41,
-    "pivot": NaN
-  },
-  "NAPA.OL": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 37.35,
-    "rs": 40,
     "pivot": NaN
   },
   "LSG.OL": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 43.68,
-    "rs": 39,
+    "pris": 43.54,
+    "rs": 40,
     "pivot": 44.14
   },
-  "AZT.OL": {
+  "AKER.OL": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 21.1,
-    "rs": 37,
+    "pris": 1058.0,
+    "rs": 33,
     "pivot": NaN
   },
   "LUMI.OL": {
@@ -852,198 +868,198 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 17.4,
-    "rs": 36,
-    "pivot": NaN
-  },
-  "AKER.OL": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 1050.0,
-    "rs": 33,
+    "rs": 29,
     "pivot": NaN
   },
   "ZLNA.OL": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 16.4,
-    "rs": 30,
-    "pivot": NaN
-  },
-  "2020.OL": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 34.24,
-    "rs": 98,
-    "pivot": NaN
-  },
-  "OTEC.OL": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 18.6,
-    "rs": 53,
+    "pris": 14.95,
+    "rs": 22,
     "pivot": NaN
   },
   "NRC.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 8.62,
-    "rs": 51,
-    "pivot": NaN
-  },
-  "ODF.OL": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 121.2,
-    "rs": 49,
+    "pris": 8.7,
+    "rs": 57,
     "pivot": NaN
   },
   "ODFB.OL": {
     "score": 2,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 118.0,
-    "rs": 49,
+    "status": "🟡",
+    "pris": 121.2,
+    "rs": 53,
     "pivot": 120.0
+  },
+  "ODF.OL": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "🟡",
+    "pris": 123.0,
+    "rs": 47,
+    "pivot": 121.8
+  },
+  "ORK.OL": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 103.5,
+    "rs": 46,
+    "pivot": 107.0
+  },
+  "OTEC.OL": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 18.2,
+    "rs": 45,
+    "pivot": NaN
   },
   "KOA.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 1.97,
-    "rs": 41,
+    "pris": 1.99,
+    "rs": 42,
     "pivot": 2.12
-  },
-  "KIT.OL": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 87.05,
-    "rs": 40,
-    "pivot": 94.05
-  },
-  "BWO.OL": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 41.2,
-    "rs": 37,
-    "pivot": NaN
   },
   "ENTRA.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "🟡",
-    "pris": 103.0,
-    "rs": 35,
+    "pris": 102.2,
+    "rs": 36,
     "pivot": 102.2
+  },
+  "ANDF.OL": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 27.5,
+    "rs": 35,
+    "pivot": NaN
   },
   "SCANA.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
     "pris": 1.4,
-    "rs": 33,
+    "rs": 35,
     "pivot": 1.48
   },
-  "BRG.OL": {
+  "BWO.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 152.0,
-    "rs": 32,
-    "pivot": 154.4
+    "pris": 40.7,
+    "rs": 34,
+    "pivot": NaN
   },
   "EPR.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 84.6,
-    "rs": 32,
+    "pris": 84.1,
+    "rs": 34,
     "pivot": 86.3
   },
-  "MULTI.OL": {
+  "PUBLI.OL": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "🟢",
+    "pris": 18.49,
+    "rs": 33,
+    "pivot": 17.91
+  },
+  "BRG.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 138.4,
-    "rs": 31,
-    "pivot": 139.2
-  },
-  "ELO.OL": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "🔵",
-    "pris": 38.0,
-    "rs": 30,
-    "pivot": 34.96
+    "pris": 152.2,
+    "rs": 32,
+    "pivot": 154.4
   },
   "PRS.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 3.84,
-    "rs": 29,
+    "pris": 3.85,
+    "rs": 31,
     "pivot": NaN
+  },
+  "ELO.OL": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "🔵",
+    "pris": 37.9,
+    "rs": 29,
+    "pivot": 34.96
   },
   "NAS.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 13.23,
-    "rs": 27,
+    "pris": 13.26,
+    "rs": 28,
     "pivot": NaN
   },
   "TEL.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 134.2,
-    "rs": 27,
-    "pivot": NaN
+    "pris": 134.7,
+    "rs": 28,
+    "pivot": 137.2
   },
   "BORR.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 40.42,
+    "pris": 41.46,
     "rs": 26,
     "pivot": NaN
   },
-  "VEND.OL": {
+  "NYKD.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 228.0,
-    "rs": 25,
-    "pivot": NaN
-  },
-  "COSH.OL": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 112.0,
-    "rs": 22,
+    "pris": 2.85,
+    "rs": 26,
     "pivot": NaN
   },
   "DDRIL.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 2.07,
-    "rs": 18,
+    "pris": 2.19,
+    "rs": 24,
     "pivot": NaN
+  },
+  "VEND.OL": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 221.6,
+    "rs": 23,
+    "pivot": NaN
+  },
+  "DFENS.OL": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 13.0,
+    "rs": 21,
+    "pivot": 13.15
   },
   "DVD.OL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 2.64,
+    "pris": 2.63,
     "rs": 3,
     "pivot": NaN
   },
@@ -1051,48 +1067,64 @@
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 71.6,
-    "rs": 43,
+    "pris": 70.5,
+    "rs": 39,
     "pivot": 72.99
-  },
-  "LINK.OL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 24.0,
-    "rs": 35,
-    "pivot": 25.18
-  },
-  "VOW.OL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 2.12,
-    "rs": 34,
-    "pivot": NaN
   },
   "NORBT.OL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 163.6,
-    "rs": 31,
+    "pris": 166.9,
+    "rs": 38,
     "pivot": NaN
+  },
+  "LINK.OL": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 23.92,
+    "rs": 37,
+    "pivot": 25.18
   },
   "NORCO.OL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 36.25,
-    "rs": 29,
+    "pris": 36.55,
+    "rs": 31,
     "pivot": NaN
   },
   "BAKKA.OL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 419.2,
-    "rs": 28,
+    "pris": 411.8,
+    "rs": 30,
+    "pivot": NaN
+  },
+  "AZT.OL": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 20.0,
+    "rs": 27,
+    "pivot": NaN
+  },
+  "MULTI.OL": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 135.0,
+    "rs": 27,
+    "pivot": 137.2
+  },
+  "ABG.OL": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 6.69,
+    "rs": 25,
     "pivot": NaN
   },
   "SBO.OL": {
@@ -1100,110 +1132,94 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 30.05,
-    "rs": 25,
+    "rs": 24,
     "pivot": 33.0
-  },
-  "ABG.OL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 6.67,
-    "rs": 24,
-    "pivot": NaN
-  },
-  "PUBLI.OL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 17.87,
-    "rs": 24,
-    "pivot": NaN
-  },
-  "NYKD.OL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 2.78,
-    "rs": 23,
-    "pivot": NaN
-  },
-  "ENH.OL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 6.58,
-    "rs": 21,
-    "pivot": 7.04
   },
   "KOMPL.OL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 6.96,
+    "pris": 7.12,
     "rs": 21,
     "pivot": 7.2
   },
-  "ZENA.OL": {
+  "COSH.OL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 0.45,
+    "pris": 111.0,
     "rs": 20,
-    "pivot": 0.55
-  },
-  "DFENS.OL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 12.6,
-    "rs": 19,
-    "pivot": 13.15
-  },
-  "NEL.OL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 1.87,
-    "rs": 19,
     "pivot": NaN
   },
   "MGN.OL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 18.2,
-    "rs": 16,
+    "pris": 18.64,
+    "rs": 20,
+    "pivot": 21.0
+  },
+  "ENH.OL": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 6.54,
+    "rs": 18,
     "pivot": NaN
+  },
+  "ACR.OL": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "🟢",
+    "pris": 4.56,
+    "rs": 17,
+    "pivot": 4.38
+  },
+  "ZENA.OL": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 0.43,
+    "rs": 16,
+    "pivot": 0.55
+  },
+  "NEL.OL": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 1.69,
+    "rs": 14,
+    "pivot": NaN
+  },
+  "APR.OL": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "🟢",
+    "pris": 38.9,
+    "rs": 11,
+    "pivot": 38.8
   },
   "AGLX.OL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 12.25,
-    "rs": 10,
-    "pivot": 14.0
-  },
-  "APR.OL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 35.8,
+    "pris": 12.0,
     "rs": 9,
-    "pivot": NaN
+    "pivot": 14.0
   },
   "XPLRA.OL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 23.3,
-    "rs": 8,
+    "pris": 24.2,
+    "rs": 9,
     "pivot": NaN
   },
   "HDLY.OL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 10.65,
+    "pris": 10.5,
     "rs": 5,
     "pivot": NaN
   },
@@ -1211,39 +1227,47 @@
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 0.01,
+    "pris": 0.02,
     "rs": 2,
     "pivot": NaN
   },
-  "QEC.OL": {
+  "VOW.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 1.68,
-    "rs": 26,
+    "pris": 2.07,
+    "rs": 30,
     "pivot": NaN
   },
   "YAR.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 385.7,
-    "rs": 22,
+    "pris": 379.3,
+    "rs": 23,
     "pivot": 411.0
+  },
+  "QEC.OL": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 1.65,
+    "rs": 22,
+    "pivot": NaN
   },
   "NOL.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 6.54,
-    "rs": 20,
+    "pris": 6.58,
+    "rs": 19,
     "pivot": 7.0
   },
   "SCATC.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 83.9,
+    "pris": 84.2,
     "rs": 18,
     "pivot": NaN
   },
@@ -1251,7 +1275,7 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 0.32,
+    "pris": 0.31,
     "rs": 17,
     "pivot": NaN
   },
@@ -1259,15 +1283,15 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 4.7,
+    "pris": 4.81,
     "rs": 16,
     "pivot": NaN
   },
-  "NHY.OL": {
+  "ARR.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 66.62,
+    "pris": 4.59,
     "rs": 15,
     "pivot": NaN
   },
@@ -1275,55 +1299,47 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 82.6,
+    "pris": 82.3,
     "rs": 15,
     "pivot": 94.9
+  },
+  "NHY.OL": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 67.04,
+    "rs": 14,
+    "pivot": NaN
   },
   "AKAST.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 8.97,
-    "rs": 14,
+    "pris": 9.16,
+    "rs": 13,
     "pivot": NaN
   },
   "ARCH.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 17.72,
-    "rs": 14,
+    "pris": 17.46,
+    "rs": 12,
     "pivot": 17.98
   },
-  "ACR.OL": {
+  "PHO.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 4.18,
-    "rs": 13,
-    "pivot": 4.48
+    "pris": 41.95,
+    "rs": 12,
+    "pivot": NaN
   },
   "PARB.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 48.05,
-    "rs": 13,
-    "pivot": NaN
-  },
-  "LOKO.OL": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 0.47,
-    "rs": 12,
-    "pivot": NaN
-  },
-  "ARR.OL": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 4.3,
+    "pris": 47.5,
     "rs": 11,
     "pivot": NaN
   },
@@ -1331,80 +1347,64 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 21.86,
-    "rs": 11,
+    "pris": 21.62,
+    "rs": 10,
     "pivot": 23.68
   },
-  "PHO.OL": {
+  "LOKO.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 40.0,
+    "pris": 0.44,
     "rs": 10,
+    "pivot": NaN
+  },
+  "DELIA.OL": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 18.0,
+    "rs": 8,
     "pivot": NaN
   },
   "TRMED.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 2.97,
-    "rs": 9,
+    "pris": 3.0,
+    "rs": 8,
     "pivot": NaN
   },
   "EAM.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 0.63,
-    "rs": 8,
+    "pris": 0.6,
+    "rs": 7,
     "pivot": 0.7
   },
-  "DELIA.OL": {
+  "ENVIP.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 18.4,
-    "rs": 7,
+    "pris": 26.45,
+    "rs": 6,
     "pivot": NaN
   },
   "SALME.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 2.5,
-    "rs": 7,
+    "pris": 2.25,
+    "rs": 6,
     "pivot": NaN
   },
   "ENSU.OL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 0.41,
-    "rs": 6,
-    "pivot": NaN
-  },
-  "ENVIP.OL": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 25.2,
+    "pris": 0.37,
     "rs": 5,
-    "pivot": NaN
-  },
-  "ELABS.OL": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 1.63,
-    "rs": 4,
-    "pivot": 3.03
-  },
-  "TECH.OL": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 1.4,
-    "rs": 4,
     "pivot": NaN
   },
   "DSRT.OL": {
@@ -1412,6 +1412,22 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 0.21,
+    "rs": 4,
+    "pivot": NaN
+  },
+  "ELABS.OL": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 1.54,
+    "rs": 4,
+    "pivot": 3.03
+  },
+  "TECH.OL": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 1.39,
     "rs": 3,
     "pivot": NaN
   },
@@ -1419,7 +1435,7 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 0.32,
+    "pris": 0.3,
     "rs": 2,
     "pivot": NaN
   }
