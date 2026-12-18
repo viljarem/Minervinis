@@ -1,7 +1,7 @@
 {
 "2020.OL": {
-"industri": "Marine Shipping",
-"sektor": "Industrials",
+"industri": null,
+"sektor": null,
 "utestaende": 1227882804.0
 },
 "ABG.OL": {
@@ -257,7 +257,12 @@
 "EAM.OL": {
 "industri": "Utilities - Renewable",
 "sektor": "Utilities",
-"utestaende": 142320980.0
+"utestaende": 55537237.0
+},
+"EIOF.OL": {
+"industri": "Oil & Gas Equipment & Services",
+"sektor": "Energy",
+"utestaende": 72983333.0
 },
 "ELABS.OL": {
 "industri": "Software - Infrastructure",
@@ -398,6 +403,11 @@
 "industri": "Oil & Gas E&P",
 "sektor": "Energy",
 "utestaende": null
+},
+"JAREN.OL": {
+"industri": "Banks - Regional",
+"sektor": "Financial Services",
+"utestaende": 5751586.0
 },
 "KCC.OL": {
 "industri": "Marine Shipping",
