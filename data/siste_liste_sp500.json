@@ -3,7 +3,7 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 240.76,
+    "pris": 245.66,
     "rs": 99,
     "pivot": NaN
   },
@@ -11,7 +11,7 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 487.45,
+    "pris": 493.26,
     "rs": 99,
     "pivot": NaN
   },
@@ -19,7 +19,7 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 253.02,
+    "pris": 253.36,
     "rs": 99,
     "pivot": NaN
   },
@@ -27,7 +27,7 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 345.66,
+    "pris": 350.07,
     "rs": 98,
     "pivot": NaN
   },
@@ -35,7 +35,7 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 255.14,
+    "pris": 256.12,
     "rs": 98,
     "pivot": NaN
   },
@@ -43,7 +43,7 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 223.88,
+    "pris": 224.23,
     "rs": 98,
     "pivot": NaN
   },
@@ -51,15 +51,23 @@
     "score": 7,
     "oppfyller": true,
     "status": "🔵",
-    "pris": 133.66,
+    "pris": 137.17,
     "rs": 98,
     "pivot": 120.58
+  },
+  "ANET": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🔵",
+    "pris": 230.67,
+    "rs": 97,
+    "pivot": 204.66
   },
   "BIIB": {
     "score": 7,
     "oppfyller": true,
     "status": "🔵",
-    "pris": 298.74,
+    "pris": 297.38,
     "rs": 97,
     "pivot": 261.0
   },
@@ -67,31 +75,23 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 431.75,
+    "pris": 439.91,
     "rs": 97,
     "pivot": NaN
   },
   "RVTY": {
     "score": 7,
     "oppfyller": true,
-    "status": "⚪",
-    "pris": 158.05,
+    "status": "🟡",
+    "pris": 158.39,
     "rs": 97,
     "pivot": 158.22
-  },
-  "ANET": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🔵",
-    "pris": 226.2,
-    "rs": 96,
-    "pivot": 204.66
   },
   "ILMN": {
     "score": 7,
     "oppfyller": true,
     "status": "🟡",
-    "pris": 233.47,
+    "pris": 237.82,
     "rs": 96,
     "pivot": 223.47
   },
@@ -99,63 +99,55 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 198.07,
+    "pris": 198.4,
     "rs": 96,
     "pivot": NaN
+  },
+  "LH": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🟡",
+    "pris": 380.49,
+    "rs": 95,
+    "pivot": 374.38
   },
   "PTC": {
     "score": 7,
     "oppfyller": true,
     "status": "🔵",
-    "pris": 195.9,
-    "rs": 96,
+    "pris": 196.57,
+    "rs": 95,
     "pivot": 142.81
   },
   "REGN": {
     "score": 7,
     "oppfyller": true,
     "status": "🔵",
-    "pris": 1029.9,
-    "rs": 96,
+    "pris": 1029.86,
+    "rs": 95,
     "pivot": 990.72
+  },
+  "A": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🟡",
+    "pris": 186.86,
+    "rs": 94,
+    "pivot": 181.27
   },
   "CDW": {
     "score": 7,
     "oppfyller": true,
     "status": "🟡",
-    "pris": 186.1,
-    "rs": 95,
+    "pris": 183.93,
+    "rs": 94,
     "pivot": 174.46
   },
   "CPAY": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 471.49,
-    "rs": 95,
-    "pivot": NaN
-  },
-  "A": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🟡",
-    "pris": 184.58,
-    "rs": 94,
-    "pivot": 181.27
-  },
-  "LH": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🟡",
-    "pris": 380.37,
-    "rs": 94,
-    "pivot": 374.38
-  },
-  "NUE": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 266.66,
+    "pris": 458.63,
     "rs": 94,
     "pivot": NaN
   },
@@ -163,71 +155,95 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 19.74,
+    "pris": 19.59,
     "rs": 94,
     "pivot": NaN
-  },
-  "AMGN": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🟡",
-    "pris": 475.54,
-    "rs": 93,
-    "pivot": 471.68
-  },
-  "DLTR": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 151.14,
-    "rs": 93,
-    "pivot": 156.99
-  },
-  "MSI": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🟡",
-    "pris": 558.38,
-    "rs": 93,
-    "pivot": 548.29
-  },
-  "TGT": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🟢",
-    "pris": 166.83,
-    "rs": 93,
-    "pivot": 166.43
   },
   "DGX": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 271.81,
-    "rs": 92,
+    "pris": 268.34,
+    "rs": 93,
+    "pivot": NaN
+  },
+  "MSI": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🟡",
+    "pris": 560.19,
+    "rs": 93,
+    "pivot": 548.29
+  },
+  "NUE": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 265.7,
+    "rs": 93,
     "pivot": NaN
   },
   "WAT": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 483.29,
-    "rs": 92,
+    "pris": 487.0,
+    "rs": 93,
     "pivot": 492.17
   },
-  "BAX": {
+  "AMGN": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 25.75,
+    "pris": 470.13,
+    "rs": 92,
+    "pivot": 471.68
+  },
+  "GEN": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 32.26,
+    "rs": 92,
+    "pivot": NaN
+  },
+  "IQV": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 272.0,
+    "rs": 92,
+    "pivot": NaN
+  },
+  "TMO": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 721.57,
+    "rs": 92,
+    "pivot": 727.56
+  },
+  "TXN": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 299.03,
+    "rs": 92,
+    "pivot": NaN
+  },
+  "ABNB": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 185.18,
     "rs": 91,
-    "pivot": 27.58
+    "pivot": NaN
   },
   "BDX": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 207.93,
+    "pris": 207.25,
     "rs": 91,
     "pivot": 219.26
   },
@@ -235,265 +251,249 @@
     "score": 7,
     "oppfyller": true,
     "status": "🟢",
-    "pris": 204.26,
+    "pris": 207.04,
     "rs": 91,
     "pivot": 202.6
-  },
-  "TMO": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 712.39,
-    "rs": 91,
-    "pivot": 727.56
-  },
-  "TXN": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 299.9,
-    "rs": 91,
-    "pivot": NaN
-  },
-  "ABNB": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 184.37,
-    "rs": 90,
-    "pivot": NaN
   },
   "ADP": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 311.02,
+    "pris": 307.76,
     "rs": 90,
     "pivot": 314.24
   },
-  "IQV": {
+  "BAX": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 268.91,
+    "pris": 25.76,
     "rs": 90,
-    "pivot": NaN
+    "pivot": 27.58
   },
   "IDXX": {
     "score": 7,
     "oppfyller": true,
-    "status": "⚪",
-    "pris": 710.73,
-    "rs": 89,
+    "status": "🟡",
+    "pris": 719.28,
+    "rs": 90,
     "pivot": 713.74
-  },
-  "MCK": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 1058.97,
-    "rs": 89,
-    "pivot": 1120.52
-  },
-  "V": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 428.21,
-    "rs": 89,
-    "pivot": NaN
-  },
-  "GEN": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 32.0,
-    "rs": 88,
-    "pivot": NaN
   },
   "TRGP": {
     "score": 7,
     "oppfyller": true,
     "status": "🟢",
-    "pris": 305.66,
-    "rs": 88,
+    "pris": 308.51,
+    "rs": 90,
     "pivot": 300.39
   },
-  "VLTO": {
+  "V": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 115.45,
-    "rs": 88,
-    "pivot": 120.35
+    "pris": 432.7,
+    "rs": 90,
+    "pivot": NaN
   },
   "CAH": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 268.2,
-    "rs": 87,
+    "pris": 270.18,
+    "rs": 89,
     "pivot": NaN
   },
   "DIS": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 129.12,
-    "rs": 87,
+    "pris": 130.73,
+    "rs": 89,
     "pivot": NaN
+  },
+  "DLTR": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 145.5,
+    "rs": 89,
+    "pivot": 156.99
+  },
+  "HPQ": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 31.09,
+    "rs": 89,
+    "pivot": NaN
+  },
+  "VRSN": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🔵",
+    "pris": 332.69,
+    "rs": 89,
+    "pivot": 323.78
+  },
+  "MCK": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 1059.04,
+    "rs": 88,
+    "pivot": 1120.52
   },
   "NDAQ": {
     "score": 7,
     "oppfyller": true,
     "status": "🟢",
-    "pris": 112.26,
-    "rs": 87,
+    "pris": 112.27,
+    "rs": 88,
     "pivot": 111.45
   },
-  "ROP": {
+  "VLTO": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 455.39,
-    "rs": 87,
-    "pivot": 487.47
-  },
-  "VRSN": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🟡",
-    "pris": 330.67,
-    "rs": 87,
-    "pivot": 323.78
-  },
-  "ALLE": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 181.35,
-    "rs": 86,
-    "pivot": 193.8
-  },
-  "EW": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 105.9,
-    "rs": 86,
-    "pivot": 108.0
-  },
-  "AJG": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 280.49,
-    "rs": 85,
-    "pivot": 294.53
+    "pris": 115.68,
+    "rs": 88,
+    "pivot": 120.35
   },
   "MA": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 654.8,
-    "rs": 85,
+    "pris": 658.99,
+    "rs": 87,
     "pivot": 681.99
   },
-  "CTAS": {
+  "AJG": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 224.49,
-    "rs": 84,
-    "pivot": 229.07
+    "pris": 280.4,
+    "rs": 86,
+    "pivot": 294.53
   },
-  "GWW": {
+  "EW": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 1427.24,
-    "rs": 84,
-    "pivot": NaN
+    "pris": 105.85,
+    "rs": 86,
+    "pivot": 108.0
   },
-  "URI": {
+  "EXPD": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 1103.7,
-    "rs": 84,
-    "pivot": NaN
-  },
-  "DRI": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🟢",
-    "pris": 245.37,
-    "rs": 83,
-    "pivot": 233.98
-  },
-  "LYV": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 190.57,
-    "rs": 83,
-    "pivot": NaN
-  },
-  "MRSH": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 207.49,
-    "rs": 83,
-    "pivot": 214.0
-  },
-  "RCL": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 325.23,
-    "rs": 83,
+    "pris": 199.27,
+    "rs": 85,
     "pivot": NaN
   },
   "WELL": {
     "score": 7,
     "oppfyller": true,
     "status": "🔵",
-    "pris": 253.47,
-    "rs": 83,
+    "pris": 255.56,
+    "rs": 85,
     "pivot": 249.75
   },
-  "EXPD": {
+  "GWW": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 199.45,
+    "pris": 1421.31,
+    "rs": 84,
+    "pivot": NaN
+  },
+  "MRSH": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 207.55,
+    "rs": 84,
+    "pivot": 214.0
+  },
+  "URI": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 1107.24,
+    "rs": 84,
+    "pivot": NaN
+  },
+  "CTAS": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 223.06,
+    "rs": 83,
+    "pivot": 229.07
+  },
+  "LYV": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 190.85,
+    "rs": 83,
+    "pivot": NaN
+  },
+  "RCL": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 318.11,
+    "rs": 83,
+    "pivot": NaN
+  },
+  "DRI": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🟢",
+    "pris": 241.8,
     "rs": 82,
+    "pivot": 233.98
+  },
+  "FOXA": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 71.76,
+    "rs": 82,
+    "pivot": NaN
+  },
+  "CHD": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 110.34,
+    "rs": 81,
+    "pivot": NaN
+  },
+  "FOX": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 64.13,
+    "rs": 81,
     "pivot": NaN
   },
   "TYL": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 407.79,
-    "rs": 82,
+    "pris": 404.27,
+    "rs": 81,
     "pivot": 437.34
   },
-  "CHD": {
+  "WTW": {
     "score": 7,
     "oppfyller": true,
-    "status": "⚪",
-    "pris": 110.41,
+    "status": "🟢",
+    "pris": 348.54,
     "rs": 81,
-    "pivot": NaN
-  },
-  "MO": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 76.39,
-    "rs": 80,
-    "pivot": NaN
+    "pivot": 344.91
   },
   "TECH": {
     "score": 7,
@@ -503,53 +503,61 @@
     "rs": 79,
     "pivot": 72.94
   },
-  "WTW": {
+  "DHR": {
     "score": 7,
     "oppfyller": true,
-    "status": "🟢",
-    "pris": 345.12,
-    "rs": 79,
-    "pivot": 344.91
-  },
-  "MMM": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 185.43,
+    "status": "🟡",
+    "pris": 238.5,
     "rs": 78,
-    "pivot": NaN
+    "pivot": 232.6
+  },
+  "BR": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🔵",
+    "pris": 192.26,
+    "rs": 77,
+    "pivot": 187.95
   },
   "NDSN": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 324.57,
+    "pris": 328.12,
     "rs": 77,
     "pivot": NaN
   },
-  "DHR": {
+  "OMC": {
     "score": 7,
     "oppfyller": true,
-    "status": "🟡",
-    "pris": 233.17,
+    "status": "⚪",
+    "pris": 87.5,
+    "rs": 77,
+    "pivot": 89.43
+  },
+  "MMM": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 185.23,
     "rs": 76,
-    "pivot": 232.6
+    "pivot": NaN
+  },
+  "AMZN": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 269.62,
+    "rs": 75,
+    "pivot": 275.34
   },
   "EMR": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 162.52,
+    "pris": 162.6,
     "rs": 75,
     "pivot": NaN
-  },
-  "ZBH": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 103.7,
-    "rs": 75,
-    "pivot": 111.2
   },
   "KVUE": {
     "score": 7,
@@ -559,51 +567,35 @@
     "rs": 73,
     "pivot": 18.08
   },
-  "OMC": {
+  "GM": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "🟢",
+    "pris": 91.43,
+    "rs": 72,
+    "pivot": 85.94
+  },
+  "ZBH": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 86.29,
-    "rs": 73,
-    "pivot": 89.43
-  },
-  "BR": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "🔵",
-    "pris": 191.51,
-    "rs": 71,
-    "pivot": 187.95
-  },
-  "AMZN": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 264.38,
-    "rs": 70,
-    "pivot": 275.34
-  },
-  "FOXA": {
-    "score": 7,
-    "oppfyller": true,
-    "status": "⚪",
-    "pris": 68.42,
-    "rs": 69,
-    "pivot": NaN
+    "pris": 102.88,
+    "rs": 72,
+    "pivot": 111.2
   },
   "SOLV": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 88.56,
-    "rs": 69,
-    "pivot": 93.1
+    "pris": 87.78,
+    "rs": 68,
+    "pivot": 89.1
   },
-  "FOX": {
+  "IBM": {
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 61.15,
+    "pris": 281.44,
     "rs": 67,
     "pivot": NaN
   },
@@ -611,7 +603,7 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 206.91,
+    "pris": 206.69,
     "rs": 66,
     "pivot": NaN
   },
@@ -619,8 +611,8 @@
     "score": 7,
     "oppfyller": true,
     "status": "⚪",
-    "pris": 72.68,
-    "rs": 62,
+    "pris": 72.81,
+    "rs": 65,
     "pivot": 76.07
   },
   "EA": {
@@ -628,607 +620,591 @@
     "oppfyller": true,
     "status": "⚪",
     "pris": 209.7,
-    "rs": 62,
+    "rs": 64,
     "pivot": NaN
+  },
+  "ARES": {
+    "score": 7,
+    "oppfyller": true,
+    "status": "⚪",
+    "pris": 131.76,
+    "rs": 49,
+    "pivot": 141.91
   },
   "FTNT": {
     "score": 6,
     "oppfyller": false,
     "status": "🟢",
-    "pris": 189.82,
+    "pris": 195.13,
     "rs": 98,
     "pivot": 186.4
   },
-  "AMD": {
+  "VLO": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 512.84,
-    "rs": 97,
+    "pris": 360.98,
+    "rs": 96,
     "pivot": NaN
   },
   "CSCO": {
     "score": 6,
     "oppfyller": false,
     "status": "🔵",
-    "pris": 130.97,
+    "pris": 131.5,
     "rs": 95,
     "pivot": 103.18
-  },
-  "VLO": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 357.36,
-    "rs": 95,
-    "pivot": NaN
   },
   "PSX": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 246.47,
-    "rs": 93,
+    "pris": 248.6,
+    "rs": 94,
     "pivot": 265.17
   },
   "FFIV": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 453.9,
+    "pris": 453.54,
     "rs": 92,
     "pivot": NaN
-  },
-  "HAS": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 112.37,
-    "rs": 92,
-    "pivot": 123.88
   },
   "MPWR": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 1537.67,
-    "rs": 92,
+    "pris": 1532.54,
+    "rs": 91,
     "pivot": NaN
   },
   "VEEV": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 270.53,
-    "rs": 92,
+    "pris": 268.92,
+    "rs": 91,
     "pivot": NaN
   },
   "MTD": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 1666.55,
-    "rs": 90,
-    "pivot": 1806.58
-  },
-  "SWK": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 99.47,
-    "rs": 89,
-    "pivot": NaN
-  },
-  "BBY": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 95.92,
+    "pris": 1683.13,
     "rs": 88,
-    "pivot": NaN
+    "pivot": 1806.58
   },
   "CCL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 31.25,
-    "rs": 88,
+    "pris": 31.09,
+    "rs": 87,
+    "pivot": NaN
+  },
+  "FDS": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 302.8,
+    "rs": 87,
+    "pivot": NaN
+  },
+  "SWK": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 99.77,
+    "rs": 87,
+    "pivot": NaN
+  },
+  "TGT": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 159.19,
+    "rs": 87,
+    "pivot": 166.43
+  },
+  "ABBV": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 287.33,
+    "rs": 86,
+    "pivot": 302.98
+  },
+  "ALLE": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 180.44,
+    "rs": 86,
+    "pivot": 193.8
+  },
+  "ROP": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 450.68,
+    "rs": 86,
+    "pivot": 487.47
+  },
+  "HAS": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 105.07,
+    "rs": 85,
+    "pivot": 123.88
+  },
+  "LLY": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 1314.47,
+    "rs": 85,
     "pivot": NaN
   },
   "WST": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 376.83,
-    "rs": 87,
-    "pivot": NaN
-  },
-  "LLY": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 1315.0,
-    "rs": 86,
+    "pris": 377.83,
+    "rs": 85,
     "pivot": NaN
   },
   "ACN": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 222.15,
-    "rs": 85,
+    "pris": 218.71,
+    "rs": 84,
     "pivot": NaN
   },
   "ZBRA": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 328.8,
-    "rs": 85,
-    "pivot": NaN
-  },
-  "ABBV": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 285.17,
+    "pris": 327.53,
     "rs": 84,
-    "pivot": 302.98
-  },
-  "FDS": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 303.49,
-    "rs": 83,
     "pivot": NaN
   },
   "AIZ": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 299.92,
-    "rs": 82,
+    "pris": 300.49,
+    "rs": 83,
     "pivot": 326.0
   },
-  "HPQ": {
+  "BBY": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 29.85,
+    "pris": 91.88,
     "rs": 82,
-    "pivot": NaN
-  },
-  "PG": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 174.28,
-    "rs": 82,
-    "pivot": 173.59
-  },
-  "DD": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 154.17,
-    "rs": 81,
     "pivot": NaN
   },
   "MAR": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 402.97,
-    "rs": 81,
+    "pris": 401.12,
+    "rs": 80,
     "pivot": 432.56
   },
-  "ULTA": {
+  "PG": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 635.37,
-    "rs": 81,
-    "pivot": NaN
-  },
-  "HST": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 24.03,
+    "pris": 173.06,
     "rs": 80,
-    "pivot": NaN
-  },
-  "KO": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 93.38,
-    "rs": 80,
-    "pivot": NaN
-  },
-  "NXPI": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 273.59,
-    "rs": 80,
-    "pivot": NaN
-  },
-  "MAS": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 77.47,
-    "rs": 79,
-    "pivot": 87.52
+    "pivot": 173.59
   },
   "TRV": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 380.27,
-    "rs": 79,
+    "pris": 379.08,
+    "rs": 80,
     "pivot": 407.06
-  },
-  "AWK": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "🔵",
-    "pris": 153.86,
-    "rs": 78,
-    "pivot": 152.77
-  },
-  "BRK-B": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 576.17,
-    "rs": 78,
-    "pivot": 596.92
-  },
-  "SJM": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 125.51,
-    "rs": 78,
-    "pivot": NaN
-  },
-  "EL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 107.63,
-    "rs": 77,
-    "pivot": 114.93
-  },
-  "GILD": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 156.56,
-    "rs": 77,
-    "pivot": 171.8
-  },
-  "GPN": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 87.83,
-    "rs": 77,
-    "pivot": NaN
-  },
-  "STE": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 248.74,
-    "rs": 77,
-    "pivot": NaN
-  },
-  "DG": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 141.21,
-    "rs": 76,
-    "pivot": 141.89
-  },
-  "EXR": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 155.89,
-    "rs": 76,
-    "pivot": 163.18
-  },
-  "KDP": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 33.32,
-    "rs": 76,
-    "pivot": 36.24
-  },
-  "AAPL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 337.76,
-    "rs": 75,
-    "pivot": 360.83
   },
   "ALL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 256.24,
-    "rs": 75,
+    "pris": 257.79,
+    "rs": 79,
     "pivot": 274.34
   },
-  "FTV": {
+  "NXPI": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 64.46,
-    "rs": 74,
-    "pivot": 68.87
-  },
-  "KEYS": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "🟡",
-    "pris": 332.78,
-    "rs": 74,
-    "pivot": 310.67
-  },
-  "AMT": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 198.26,
-    "rs": 73,
-    "pivot": 197.01
-  },
-  "PWR": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "🟡",
-    "pris": 658.01,
-    "rs": 73,
-    "pivot": 617.48
-  },
-  "ECL": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 302.02,
-    "rs": 72,
-    "pivot": 312.38
-  },
-  "FAST": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 52.16,
-    "rs": 71,
-    "pivot": NaN
-  },
-  "IEX": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 231.04,
-    "rs": 71,
-    "pivot": NaN
-  },
-  "GRMN": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 274.54,
-    "rs": 70,
-    "pivot": 296.95
-  },
-  "MSCI": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 635.79,
-    "rs": 70,
-    "pivot": NaN
-  },
-  "PSA": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 324.05,
-    "rs": 69,
-    "pivot": 345.89
-  },
-  "SBUX": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 104.88,
-    "rs": 69,
-    "pivot": 110.85
-  },
-  "SWKS": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 81.02,
-    "rs": 69,
+    "pris": 272.35,
+    "rs": 79,
     "pivot": NaN
   },
   "COP": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 129.81,
-    "rs": 68,
+    "pris": 132.37,
+    "rs": 78,
     "pivot": 143.55
   },
-  "SPG": {
+  "HST": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 221.65,
-    "rs": 68,
+    "pris": 23.85,
+    "rs": 78,
     "pivot": NaN
   },
-  "COR": {
+  "KO": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 351.93,
-    "rs": 67,
-    "pivot": 363.5
-  },
-  "MRK": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 136.02,
-    "rs": 66,
+    "pris": 92.78,
+    "rs": 78,
     "pivot": NaN
   },
-  "PYPL": {
+  "MO": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 55.37,
-    "rs": 66,
+    "pris": 75.8,
+    "rs": 78,
+    "pivot": NaN
+  },
+  "AAPL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 342.01,
+    "rs": 77,
+    "pivot": 360.83
+  },
+  "BRK-B": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 577.74,
+    "rs": 77,
+    "pivot": 596.92
+  },
+  "DD": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 150.61,
+    "rs": 76,
+    "pivot": NaN
+  },
+  "EXR": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 155.2,
+    "rs": 76,
+    "pivot": 163.18
+  },
+  "GPN": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 87.85,
+    "rs": 76,
+    "pivot": NaN
+  },
+  "AWK": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 151.5,
+    "rs": 75,
+    "pivot": 152.77
+  },
+  "MAS": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 77.24,
+    "rs": 75,
+    "pivot": 87.52
+  },
+  "PWR": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 662.64,
+    "rs": 75,
+    "pivot": NaN
+  },
+  "AMT": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "🟢",
+    "pris": 199.07,
+    "rs": 74,
+    "pivot": 197.01
+  },
+  "SJM": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 124.48,
+    "rs": 74,
+    "pivot": NaN
+  },
+  "STE": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 248.71,
+    "rs": 74,
+    "pivot": NaN
+  },
+  "FTV": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 64.38,
+    "rs": 73,
+    "pivot": 68.87
+  },
+  "GILD": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 155.66,
+    "rs": 73,
+    "pivot": 171.8
+  },
+  "MSCI": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 637.0,
+    "rs": 73,
+    "pivot": NaN
+  },
+  "GRMN": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 278.13,
+    "rs": 72,
+    "pivot": 296.95
+  },
+  "IEX": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 232.15,
+    "rs": 71,
     "pivot": NaN
   },
   "SPGI": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 461.33,
-    "rs": 66,
+    "pris": 465.43,
+    "rs": 71,
     "pivot": 484.95
   },
-  "IBM": {
+  "DG": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 276.58,
-    "rs": 65,
-    "pivot": NaN
+    "pris": 138.99,
+    "rs": 70,
+    "pivot": 141.89
   },
-  "KIM": {
+  "ECL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 24.69,
-    "rs": 64,
-    "pivot": 25.94
+    "pris": 303.39,
+    "rs": 70,
+    "pivot": 312.38
   },
-  "RL": {
+  "EL": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 391.35,
-    "rs": 64,
-    "pivot": NaN
+    "pris": 104.33,
+    "rs": 69,
+    "pivot": 114.93
   },
-  "WAB": {
+  "KEYS": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "🟡",
+    "pris": 329.13,
+    "rs": 69,
+    "pivot": 310.67
+  },
+  "COR": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 282.62,
-    "rs": 64,
-    "pivot": NaN
-  },
-  "INCY": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 117.35,
-    "rs": 63,
-    "pivot": 124.13
-  },
-  "J": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 145.85,
-    "rs": 63,
-    "pivot": 161.27
-  },
-  "META": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "🔵",
-    "pris": 712.46,
-    "rs": 62,
-    "pivot": 648.45
+    "pris": 350.14,
+    "rs": 68,
+    "pivot": 363.5
   },
   "CVX": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 200.57,
-    "rs": 61,
+    "pris": 204.29,
+    "rs": 68,
     "pivot": 218.22
+  },
+  "KDP": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 32.62,
+    "rs": 67,
+    "pivot": 36.24
+  },
+  "PYPL": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 55.42,
+    "rs": 67,
+    "pivot": NaN
+  },
+  "FAST": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 51.45,
+    "rs": 66,
+    "pivot": NaN
+  },
+  "SWKS": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 79.3,
+    "rs": 66,
+    "pivot": NaN
+  },
+  "META": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "🔵",
+    "pris": 722.49,
+    "rs": 65,
+    "pivot": 648.45
+  },
+  "MRK": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 136.08,
+    "rs": 64,
+    "pivot": NaN
+  },
+  "RMD": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 241.25,
+    "rs": 64,
+    "pivot": 247.49
+  },
+  "WAB": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 284.15,
+    "rs": 64,
+    "pivot": NaN
+  },
+  "DOC": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 20.34,
+    "rs": 62,
+    "pivot": 20.7
+  },
+  "J": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 145.59,
+    "rs": 62,
+    "pivot": 161.27
   },
   "EQIX": {
     "score": 6,
     "oppfyller": false,
     "status": "🟡",
-    "pris": 1054.31,
-    "rs": 60,
+    "pris": 1055.02,
+    "rs": 61,
     "pivot": 1025.68
   },
   "CMG": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 35.73,
-    "rs": 57,
+    "pris": 36.08,
+    "rs": 59,
     "pivot": NaN
-  },
-  "AME": {
-    "score": 6,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 240.0,
-    "rs": 55,
-    "pivot": 245.43
   },
   "GDDY": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 101.95,
-    "rs": 54,
+    "pris": 101.27,
+    "rs": 58,
     "pivot": 106.85
   },
-  "GM": {
+  "OKE": {
+    "score": 6,
+    "oppfyller": false,
+    "status": "🟡",
+    "pris": 91.18,
+    "rs": 57,
+    "pivot": 90.15
+  },
+  "HSIC": {
     "score": 6,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 85.1,
+    "pris": 86.1,
     "rs": 54,
-    "pivot": 85.94
+    "pivot": 89.83
+  },
+  "AMD": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 504.94,
+    "rs": 97,
+    "pivot": NaN
   },
   "MPC": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 359.81,
-    "rs": 95,
+    "pris": 362.5,
+    "rs": 96,
     "pivot": NaN
   },
   "CNC": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 62.35,
-    "rs": 89,
+    "pris": 64.15,
+    "rs": 93,
     "pivot": NaN
   },
   "WBD": {
@@ -1236,319 +1212,367 @@
     "oppfyller": false,
     "status": "🔵",
     "pris": 30.95,
-    "rs": 86,
+    "rs": 87,
     "pivot": 28.99
   },
   "CASY": {
     "score": 5,
     "oppfyller": false,
     "status": "🔵",
-    "pris": 775.7,
-    "rs": 85,
+    "pris": 757.97,
+    "rs": 83,
     "pivot": 722.96
   },
   "CVNA": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 79.66,
-    "rs": 79,
+    "pris": 81.05,
+    "rs": 82,
     "pivot": NaN
-  },
-  "GNRC": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 232.65,
-    "rs": 78,
-    "pivot": NaN
-  },
-  "ICE": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 176.31,
-    "rs": 78,
-    "pivot": 181.38
-  },
-  "GEHC": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 77.92,
-    "rs": 76,
-    "pivot": NaN
-  },
-  "CME": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 312.28,
-    "rs": 75,
-    "pivot": 321.34
   },
   "APA": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 40.28,
-    "rs": 74,
+    "pris": 40.82,
+    "rs": 81,
     "pivot": 48.57
   },
-  "CSX": {
+  "CME": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 48.13,
-    "rs": 74,
-    "pivot": 52.48
+    "pris": 313.81,
+    "rs": 80,
+    "pivot": 321.34
+  },
+  "ICE": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 177.5,
+    "rs": 80,
+    "pivot": 181.38
+  },
+  "GNRC": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 228.43,
+    "rs": 78,
+    "pivot": NaN
+  },
+  "ULTA": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 611.43,
+    "rs": 76,
+    "pivot": NaN
   },
   "RSG": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 242.76,
-    "rs": 74,
-    "pivot": 256.0
-  },
-  "HLT": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 350.59,
+    "pris": 242.61,
     "rs": 73,
-    "pivot": 381.18
-  },
-  "EG": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 389.61,
-    "rs": 72,
-    "pivot": 435.67
-  },
-  "SNPS": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "🔵",
-    "pris": 480.88,
-    "rs": 68,
-    "pivot": 437.08
-  },
-  "AVGO": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "🔵",
-    "pris": 391.05,
-    "rs": 67,
-    "pivot": 346.06
-  },
-  "CL": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 95.2,
-    "rs": 67,
-    "pivot": 101.81
+    "pivot": 256.0
   },
   "UPS": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 109.9,
-    "rs": 67,
+    "pris": 112.34,
+    "rs": 73,
     "pivot": 113.29
   },
-  "MDLZ": {
+  "AVGO": {
     "score": 5,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 63.11,
-    "rs": 64,
-    "pivot": 68.92
+    "status": "🔵",
+    "pris": 399.79,
+    "rs": 72,
+    "pivot": 346.06
   },
-  "ED": {
+  "HLT": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 114.96,
-    "rs": 63,
-    "pivot": 122.0
+    "pris": 351.77,
+    "rs": 72,
+    "pivot": 381.18
   },
-  "VRTX": {
+  "CSX": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 524.96,
-    "rs": 63,
-    "pivot": NaN
+    "pris": 48.1,
+    "rs": 71,
+    "pivot": 52.48
+  },
+  "EG": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 391.17,
+    "rs": 71,
+    "pivot": 435.67
+  },
+  "PSA": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 320.59,
+    "rs": 71,
+    "pivot": 345.89
   },
   "EOG": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 141.44,
-    "rs": 62,
+    "pris": 143.57,
+    "rs": 69,
     "pivot": 158.4
   },
-  "DOC": {
+  "GEHC": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 20.27,
-    "rs": 61,
-    "pivot": 20.7
-  },
-  "AKAM": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 119.17,
-    "rs": 60,
+    "pris": 77.82,
+    "rs": 68,
     "pivot": NaN
   },
-  "VMRK": {
+  "SPG": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 65.72,
-    "rs": 60,
+    "pris": 219.53,
+    "rs": 67,
     "pivot": NaN
   },
-  "CB": {
+  "CL": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 354.56,
-    "rs": 59,
-    "pivot": 382.11
+    "pris": 94.53,
+    "rs": 66,
+    "pivot": 101.81
   },
   "GE": {
     "score": 5,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 339.44,
-    "rs": 59,
+    "status": "🟡",
+    "pris": 349.22,
+    "rs": 65,
     "pivot": 343.59
   },
-  "VTR": {
+  "ED": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 89.71,
-    "rs": 59,
-    "pivot": 91.34
-  },
-  "HSIC": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 85.19,
-    "rs": 58,
-    "pivot": 89.83
-  },
-  "PGR": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 226.08,
-    "rs": 58,
-    "pivot": 240.29
-  },
-  "XOM": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 154.31,
-    "rs": 58,
-    "pivot": 170.63
-  },
-  "CINF": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 176.57,
-    "rs": 57,
-    "pivot": 195.72
-  },
-  "WRB": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 72.42,
-    "rs": 57,
-    "pivot": 79.26
-  },
-  "RTX": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 201.7,
-    "rs": 56,
-    "pivot": 203.5
+    "pris": 114.75,
+    "rs": 63,
+    "pivot": 122.0
   },
   "GD": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 367.42,
-    "rs": 55,
+    "pris": 374.88,
+    "rs": 63,
     "pivot": 386.6
   },
-  "IRM": {
+  "VRTX": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 524.14,
+    "rs": 63,
+    "pivot": NaN
+  },
+  "RTX": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "🟡",
+    "pris": 205.41,
+    "rs": 62,
+    "pivot": 203.5
+  },
+  "SBUX": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 103.44,
+    "rs": 62,
+    "pivot": 110.85
+  },
+  "KIM": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 24.46,
+    "rs": 61,
+    "pivot": 25.94
+  },
+  "SNPS": {
     "score": 5,
     "oppfyller": false,
     "status": "🟢",
-    "pris": 112.06,
-    "rs": 55,
-    "pivot": 107.22
+    "pris": 472.57,
+    "rs": 61,
+    "pivot": 437.08
   },
-  "ACGL": {
+  "CB": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 100.19,
-    "rs": 54,
-    "pivot": NaN
+    "pris": 355.37,
+    "rs": 60,
+    "pivot": 382.11
   },
-  "DXCM": {
+  "INCY": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 79.15,
-    "rs": 53,
-    "pivot": NaN
+    "pris": 116.26,
+    "rs": 60,
+    "pivot": 124.13
   },
-  "XYZ": {
+  "VMRK": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 73.85,
-    "rs": 53,
+    "pris": 66.19,
+    "rs": 60,
     "pivot": NaN
   },
   "BLK": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 1106.31,
-    "rs": 52,
+    "pris": 1117.8,
+    "rs": 59,
+    "pivot": NaN
+  },
+  "VTR": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 90.31,
+    "rs": 59,
+    "pivot": 91.34
+  },
+  "XOM": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 155.9,
+    "rs": 59,
+    "pivot": 170.63
+  },
+  "DXCM": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 80.29,
+    "rs": 58,
+    "pivot": NaN
+  },
+  "MDLZ": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 62.71,
+    "rs": 58,
+    "pivot": 68.92
+  },
+  "PGR": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 224.52,
+    "rs": 56,
+    "pivot": 240.29
+  },
+  "WRB": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 72.69,
+    "rs": 56,
+    "pivot": 79.26
+  },
+  "AME": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 241.49,
+    "rs": 55,
+    "pivot": 245.43
+  },
+  "CINF": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 177.13,
+    "rs": 55,
+    "pivot": 195.72
+  },
+  "MET": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 90.48,
+    "rs": 55,
+    "pivot": NaN
+  },
+  "ACGL": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 100.78,
+    "rs": 54,
+    "pivot": NaN
+  },
+  "RL": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 380.39,
+    "rs": 53,
     "pivot": NaN
   },
   "DE": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 622.73,
+    "pris": 627.04,
     "rs": 52,
     "pivot": NaN
   },
-  "MET": {
+  "IRM": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "🟢",
+    "pris": 112.17,
+    "rs": 52,
+    "pivot": 107.22
+  },
+  "ELV": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 89.32,
-    "rs": 51,
+    "pris": 378.87,
+    "rs": 50,
+    "pivot": NaN
+  },
+  "XYZ": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 73.52,
+    "rs": 50,
     "pivot": NaN
   },
   "AES": {
@@ -1556,24 +1580,24 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 15.04,
-    "rs": 49,
+    "rs": 48,
     "pivot": NaN
   },
-  "PAYX": {
+  "IBKR": {
     "score": 5,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 109.81,
+    "status": "🟡",
+    "pris": 83.03,
     "rs": 48,
-    "pivot": 122.72
+    "pivot": 81.49
   },
-  "EBAY": {
+  "MSFT": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 101.08,
+    "pris": 458.76,
     "rs": 47,
-    "pivot": 124.59
+    "pivot": NaN
   },
   "EQR": {
     "score": 5,
@@ -1583,43 +1607,27 @@
     "rs": 46,
     "pivot": 71.5
   },
+  "MCO": {
+    "score": 5,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 479.14,
+    "rs": 45,
+    "pivot": NaN
+  },
   "AVB": {
     "score": 5,
     "oppfyller": false,
     "status": "⚪",
     "pris": 184.06,
-    "rs": 45,
-    "pivot": NaN
-  },
-  "IBKR": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 81.37,
     "rs": 44,
-    "pivot": 81.49
-  },
-  "ELV": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 370.79,
-    "rs": 43,
     "pivot": NaN
-  },
-  "ARES": {
-    "score": 5,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 128.29,
-    "rs": 40,
-    "pivot": 141.91
   },
   "MU": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 806.37,
+    "pris": 800.0,
     "rs": 97,
     "pivot": NaN
   },
@@ -1627,391 +1635,327 @@
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 212.87,
-    "rs": 90,
+    "pris": 210.72,
+    "rs": 88,
     "pivot": NaN
-  },
-  "CLX": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 109.17,
-    "rs": 81,
-    "pivot": 110.98
   },
   "LMT": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 601.16,
-    "rs": 73,
+    "pris": 609.81,
+    "rs": 79,
     "pivot": 615.85
   },
   "CCI": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 90.03,
-    "rs": 72,
-    "pivot": NaN
-  },
-  "COST": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 1041.02,
-    "rs": 72,
-    "pivot": 1019.94
-  },
-  "STX": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 613.57,
-    "rs": 70,
+    "pris": 89.96,
+    "rs": 74,
     "pivot": NaN
   },
   "TDY": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 665.99,
+    "pris": 675.84,
+    "rs": 74,
+    "pivot": NaN
+  },
+  "TSN": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 62.22,
     "rs": 70,
+    "pivot": NaN
+  },
+  "CLX": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 104.45,
+    "rs": 68,
+    "pivot": 110.98
+  },
+  "HCA": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 492.43,
+    "rs": 67,
+    "pivot": 505.61
+  },
+  "VZ": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "🔵",
+    "pris": 50.18,
+    "rs": 66,
+    "pivot": 47.15
+  },
+  "STX": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 611.68,
+    "rs": 65,
+    "pivot": NaN
+  },
+  "UNP": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 282.65,
+    "rs": 65,
+    "pivot": 305.72
+  },
+  "BEN": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 30.92,
+    "rs": 63,
     "pivot": NaN
   },
   "NCLH": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 19.51,
-    "rs": 69,
+    "pris": 19.24,
+    "rs": 63,
     "pivot": NaN
-  },
-  "HCA": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 490.26,
-    "rs": 68,
-    "pivot": 505.61
   },
   "YUM": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 165.65,
-    "rs": 68,
+    "pris": 162.05,
+    "rs": 62,
     "pivot": 167.92
-  },
-  "UNP": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 281.92,
-    "rs": 66,
-    "pivot": 305.72
-  },
-  "DPZ": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 368.28,
-    "rs": 65,
-    "pivot": 363.51
-  },
-  "JBL": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "🔵",
-    "pris": 312.96,
-    "rs": 65,
-    "pivot": 263.12
-  },
-  "KR": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 68.76,
-    "rs": 65,
-    "pivot": NaN
   },
   "WDC": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 365.1,
-    "rs": 65,
+    "pris": 366.45,
+    "rs": 61,
     "pivot": NaN
   },
-  "BEN": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 31.12,
-    "rs": 64,
-    "pivot": NaN
-  },
-  "VZ": {
+  "JBL": {
     "score": 4,
     "oppfyller": false,
     "status": "🔵",
-    "pris": 50.11,
-    "rs": 64,
-    "pivot": 47.15
-  },
-  "PPG": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 115.92,
-    "rs": 63,
-    "pivot": NaN
-  },
-  "WM": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 236.37,
-    "rs": 62,
-    "pivot": 248.94
-  },
-  "RMD": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 240.82,
-    "rs": 61,
-    "pivot": 247.49
+    "pris": 311.46,
+    "rs": 60,
+    "pivot": 263.12
   },
   "BALL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 62.34,
-    "rs": 60,
-    "pivot": NaN
-  },
-  "DAL": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 81.65,
+    "pris": 62.71,
     "rs": 59,
-    "pivot": 85.32
-  },
-  "WEC": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 114.63,
-    "rs": 58,
-    "pivot": 119.18
-  },
-  "IFF": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 79.3,
-    "rs": 57,
     "pivot": NaN
-  },
-  "SHW": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 340.77,
-    "rs": 57,
-    "pivot": 370.37
-  },
-  "APD": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 289.32,
-    "rs": 56,
-    "pivot": 318.48
-  },
-  "ERIE": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 255.04,
-    "rs": 56,
-    "pivot": 282.37
   },
   "TDG": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 1268.5,
-    "rs": 56,
+    "pris": 1279.04,
+    "rs": 59,
+    "pivot": NaN
+  },
+  "AKAM": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 119.34,
+    "rs": 58,
     "pivot": NaN
   },
   "FDX": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 301.16,
-    "rs": 55,
+    "pris": 303.07,
+    "rs": 57,
     "pivot": 328.77
+  },
+  "LIN": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 500.5,
+    "rs": 57,
+    "pivot": NaN
+  },
+  "PPG": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 115.28,
+    "rs": 57,
+    "pivot": NaN
+  },
+  "WEC": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 114.95,
+    "rs": 57,
+    "pivot": 119.18
+  },
+  "DAL": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 82.21,
+    "rs": 56,
+    "pivot": 85.32
   },
   "HON": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 227.5,
+    "pris": 229.6,
+    "rs": 56,
+    "pivot": NaN
+  },
+  "APD": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 291.09,
     "rs": 55,
+    "pivot": 318.48
+  },
+  "NSC": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 321.37,
+    "rs": 55,
+    "pivot": 336.0
+  },
+  "ADI": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 368.22,
+    "rs": 54,
     "pivot": NaN
   },
   "UDR": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 37.07,
-    "rs": 55,
+    "pris": 37.19,
+    "rs": 54,
     "pivot": 37.54
   },
-  "LIN": {
+  "ERIE": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 494.15,
-    "rs": 54,
-    "pivot": NaN
-  },
-  "NSC": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 317.45,
-    "rs": 54,
-    "pivot": 336.0
-  },
-  "KMI": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 32.53,
+    "pris": 256.55,
     "rs": 53,
-    "pivot": 32.41
+    "pivot": 282.37
   },
-  "MDT": {
+  "IFF": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 93.21,
-    "rs": 53,
+    "pris": 79.08,
+    "rs": 52,
     "pivot": NaN
   },
   "UHS": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 187.34,
-    "rs": 53,
+    "pris": 190.11,
+    "rs": 52,
     "pivot": 193.32
   },
-  "ADI": {
+  "ITW": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 367.15,
-    "rs": 52,
+    "pris": 274.73,
+    "rs": 51,
     "pivot": NaN
   },
   "JNJ": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 254.11,
-    "rs": 52,
+    "pris": 254.43,
+    "rs": 51,
     "pivot": 288.81
   },
-  "PM": {
+  "MDT": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 180.94,
-    "rs": 52,
-    "pivot": 200.75
-  },
-  "ITW": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 273.67,
-    "rs": 51,
-    "pivot": NaN
-  },
-  "OKE": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 89.74,
-    "rs": 51,
-    "pivot": 90.15
-  },
-  "BF-B": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 27.36,
+    "pris": 92.7,
     "rs": 50,
     "pivot": NaN
-  },
-  "PNW": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 98.59,
-    "rs": 49,
-    "pivot": NaN
-  },
-  "CDNS": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "🟡",
-    "pris": 324.33,
-    "rs": 48,
-    "pivot": 314.5
   },
   "EVRG": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 81.52,
+    "pris": 82.46,
+    "rs": 49,
+    "pivot": NaN
+  },
+  "SHW": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 339.68,
+    "rs": 49,
+    "pivot": 370.37
+  },
+  "PNW": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 98.85,
     "rs": 48,
-    "pivot": NaN
+    "pivot": 105.52
   },
-  "KMB": {
+  "BF-B": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 102.83,
-    "rs": 48,
+    "pris": 27.28,
+    "rs": 47,
     "pivot": NaN
   },
-  "AVY": {
+  "PM": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 173.48,
-    "rs": 46,
-    "pivot": NaN
+    "pris": 180.68,
+    "rs": 47,
+    "pivot": 200.75
   },
-  "PKG": {
+  "STT": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 228.61,
-    "rs": 46,
+    "pris": 155.83,
+    "rs": 45,
     "pivot": NaN
   },
-  "MSFT": {
+  "WDAY": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 452.15,
+    "pris": 165.43,
     "rs": 45,
     "pivot": NaN
   },
@@ -2019,31 +1963,71 @@
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 62.75,
-    "rs": 43,
+    "pris": 62.99,
+    "rs": 44,
     "pivot": 67.02
   },
-  "WDAY": {
+  "KHC": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 164.01,
+    "pris": 23.54,
+    "rs": 44,
+    "pivot": 26.27
+  },
+  "KMB": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 102.59,
+    "rs": 44,
+    "pivot": NaN
+  },
+  "CDNS": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "🟡",
+    "pris": 322.41,
+    "rs": 43,
+    "pivot": 314.5
+  },
+  "INVH": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 27.12,
     "rs": 43,
     "pivot": NaN
   },
-  "MCO": {
+  "PKG": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 471.27,
+    "pris": 227.71,
+    "rs": 43,
+    "pivot": NaN
+  },
+  "AVY": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 172.46,
     "rs": 42,
     "pivot": NaN
   },
-  "STT": {
+  "PAYX": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 154.68,
+    "pris": 107.46,
+    "rs": 42,
+    "pivot": 122.72
+  },
+  "UNH": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 348.73,
     "rs": 42,
     "pivot": NaN
   },
@@ -2051,183 +2035,271 @@
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 104.93,
+    "pris": 105.55,
     "rs": 41,
     "pivot": 109.37
-  },
-  "KHC": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 23.49,
-    "rs": 41,
-    "pivot": 26.27
   },
   "AFL": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 113.63,
-    "rs": 40,
-    "pivot": 130.56
-  },
-  "IT": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 174.4,
-    "rs": 40,
-    "pivot": 196.09
-  },
-  "FLEX": {
-    "score": 4,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 88.81,
-    "rs": 38,
+    "pris": 113.91,
+    "rs": 41,
     "pivot": NaN
   },
-  "UNH": {
+  "HD": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 347.28,
-    "rs": 38,
-    "pivot": NaN
+    "pris": 327.56,
+    "rs": 41,
+    "pivot": 360.07
   },
-  "TSLA": {
+  "EBAY": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 393.33,
-    "rs": 36,
+    "pris": 99.05,
+    "rs": 39,
+    "pivot": 124.59
+  },
+  "GPC": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 116.81,
+    "rs": 39,
+    "pivot": 129.84
+  },
+  "PFE": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 26.11,
+    "rs": 38,
     "pivot": NaN
   },
   "PRU": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 107.65,
-    "rs": 35,
+    "pris": 108.96,
+    "rs": 38,
     "pivot": NaN
   },
-  "PFE": {
+  "IT": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 25.79,
+    "pris": 170.57,
+    "rs": 36,
+    "pivot": 196.09
+  },
+  "TSLA": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 391.54,
     "rs": 34,
     "pivot": NaN
+  },
+  "VST": {
+    "score": 4,
+    "oppfyller": false,
+    "status": "🟢",
+    "pris": 148.9,
+    "rs": 34,
+    "pivot": 147.8
   },
   "AIG": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 74.48,
-    "rs": 32,
+    "pris": 75.28,
+    "rs": 31,
     "pivot": 83.91
   },
-  "QCOM": {
+  "FLEX": {
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 168.85,
-    "rs": 29,
+    "pris": 87.51,
+    "rs": 30,
     "pivot": NaN
   },
   "DELL": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 354.25,
-    "rs": 97,
+    "pris": 355.68,
+    "rs": 96,
     "pivot": NaN
   },
   "HPE": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 48.32,
-    "rs": 94,
-    "pivot": NaN
-  },
-  "CHTR": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 183.91,
-    "rs": 86,
+    "pris": 48.46,
+    "rs": 95,
     "pivot": NaN
   },
   "MRVL": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 175.2,
-    "rs": 84,
+    "pris": 174.9,
+    "rs": 83,
+    "pivot": NaN
+  },
+  "CHTR": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 174.92,
+    "rs": 82,
     "pivot": NaN
   },
   "APP": {
     "score": 3,
     "oppfyller": false,
     "status": "🔵",
-    "pris": 491.71,
-    "rs": 80,
+    "pris": 496.16,
+    "rs": 79,
     "pivot": 438.21
   },
-  "TSN": {
+  "COST": {
     "score": 3,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 62.48,
-    "rs": 72,
-    "pivot": NaN
+    "status": "🟢",
+    "pris": 1030.56,
+    "rs": 70,
+    "pivot": 1019.94
   },
   "DDOG": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 203.12,
-    "rs": 71,
+    "pris": 204.14,
+    "rs": 70,
     "pivot": NaN
+  },
+  "DPZ": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "🟢",
+    "pris": 365.79,
+    "rs": 69,
+    "pivot": 363.51
   },
   "RKT": {
     "score": 3,
     "oppfyller": false,
     "status": "🟡",
-    "pris": 15.59,
-    "rs": 71,
+    "pris": 15.79,
+    "rs": 69,
     "pivot": 15.38
   },
-  "CMCSA": {
+  "TKO": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 26.62,
-    "rs": 61,
+    "pris": 220.4,
+    "rs": 69,
     "pivot": NaN
   },
   "IR": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 83.48,
-    "rs": 61,
+    "pris": 85.04,
+    "rs": 64,
     "pivot": 87.7
   },
-  "TKO": {
+  "KR": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 212.88,
+    "pris": 67.39,
+    "rs": 64,
+    "pivot": NaN
+  },
+  "WM": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 235.42,
+    "rs": 61,
+    "pivot": 248.94
+  },
+  "CMCSA": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 26.23,
     "rs": 60,
     "pivot": NaN
+  },
+  "KMI": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "🟢",
+    "pris": 33.1,
+    "rs": 58,
+    "pivot": 32.41
+  },
+  "HWM": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "🔵",
+    "pris": 246.51,
+    "rs": 56,
+    "pivot": 226.05
+  },
+  "WMB": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "🟢",
+    "pris": 73.68,
+    "rs": 55,
+    "pivot": 70.45
+  },
+  "COHR": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 284.54,
+    "rs": 53,
+    "pivot": NaN
+  },
+  "CPRT": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 33.43,
+    "rs": 53,
+    "pivot": NaN
+  },
+  "CF": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 110.9,
+    "rs": 52,
+    "pivot": 125.68
+  },
+  "D": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 65.48,
+    "rs": 51,
+    "pivot": 71.09
   },
   "STLD": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 214.01,
+    "pris": 215.5,
     "rs": 51,
     "pivot": NaN
   },
@@ -2235,39 +2307,15 @@
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 140.61,
+    "pris": 140.05,
     "rs": 50,
     "pivot": 155.05
-  },
-  "D": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 65.38,
-    "rs": 50,
-    "pivot": 71.09
-  },
-  "HWM": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "🟡",
-    "pris": 240.38,
-    "rs": 50,
-    "pivot": 226.05
-  },
-  "JCI": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 142.39,
-    "rs": 50,
-    "pivot": 150.34
   },
   "DUK": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 125.48,
+    "pris": 125.64,
     "rs": 49,
     "pivot": 131.87
   },
@@ -2275,223 +2323,191 @@
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 188.2,
+    "pris": 188.45,
     "rs": 49,
     "pivot": NaN
   },
-  "WMB": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 72.11,
-    "rs": 48,
-    "pivot": 70.45
-  },
-  "ES": {
+  "JCI": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 69.81,
+    "pris": 141.57,
     "rs": 47,
-    "pivot": 73.05
-  },
-  "ESS": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 270.35,
-    "rs": 47,
-    "pivot": NaN
+    "pivot": 150.34
   },
   "VMC": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 276.44,
+    "pris": 279.1,
     "rs": 47,
     "pivot": 295.37
   },
-  "MCD": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 282.6,
-    "rs": 45,
-    "pivot": 281.56
-  },
-  "Q": {
+  "ESS": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 115.69,
-    "rs": 45,
+    "pris": 271.48,
+    "rs": 46,
     "pivot": NaN
-  },
-  "CPRT": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 32.31,
-    "rs": 44,
-    "pivot": NaN
-  },
-  "INVH": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 27.08,
-    "rs": 44,
-    "pivot": NaN
-  },
-  "AON": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 320.01,
-    "rs": 43,
-    "pivot": 350.47
-  },
-  "TEL": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 214.4,
-    "rs": 43,
-    "pivot": 223.1
   },
   "LDOS": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 139.03,
-    "rs": 42,
+    "pris": 139.31,
+    "rs": 46,
     "pivot": NaN
   },
-  "ON": {
+  "TEL": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 71.8,
-    "rs": 42,
-    "pivot": NaN
+    "pris": 217.94,
+    "rs": 45,
+    "pivot": 223.1
   },
-  "CF": {
+  "AON": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 108.95,
-    "rs": 41,
-    "pivot": 125.68
+    "pris": 319.74,
+    "rs": 43,
+    "pivot": 350.47
+  },
+  "MCD": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 281.54,
+    "rs": 42,
+    "pivot": 281.56
   },
   "PH": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 939.69,
-    "rs": 41,
+    "pris": 946.02,
+    "rs": 42,
     "pivot": 978.05
-  },
-  "FRT": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 108.85,
-    "rs": 40,
-    "pivot": NaN
-  },
-  "GPC": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 115.2,
-    "rs": 39,
-    "pivot": 129.84
   },
   "IVZ": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 27.82,
-    "rs": 38,
+    "pris": 27.9,
+    "rs": 41,
     "pivot": 29.47
   },
-  "AMCR": {
+  "ON": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 40.55,
-    "rs": 37,
+    "pris": 71.07,
+    "rs": 40,
     "pivot": NaN
   },
-  "DVA": {
+  "FRT": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 161.34,
-    "rs": 36,
+    "pris": 108.1,
+    "rs": 39,
     "pivot": NaN
-  },
-  "UAL": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 106.82,
-    "rs": 34,
-    "pivot": 109.64
-  },
-  "NTRS": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 155.26,
-    "rs": 33,
-    "pivot": 182.4
   },
   "NWS": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 29.19,
-    "rs": 32,
+    "pris": 29.88,
+    "rs": 38,
     "pivot": 30.32
+  },
+  "DVA": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 161.62,
+    "rs": 37,
+    "pivot": NaN
   },
   "NWSA": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 25.81,
-    "rs": 32,
+    "pris": 26.42,
+    "rs": 37,
     "pivot": 27.19
   },
-  "BMY": {
+  "AMCR": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 54.98,
-    "rs": 31,
+    "pris": 40.6,
+    "rs": 35,
+    "pivot": NaN
+  },
+  "OXY": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 50.98,
+    "rs": 34,
+    "pivot": 58.73
+  },
+  "TWLO": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 178.33,
+    "rs": 33,
     "pivot": NaN
   },
   "AMP": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 470.05,
-    "rs": 30,
+    "pris": 472.32,
+    "rs": 32,
     "pivot": NaN
+  },
+  "BMY": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 55.75,
+    "rs": 32,
+    "pivot": NaN
+  },
+  "NTRS": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 153.96,
+    "rs": 32,
+    "pivot": 182.4
+  },
+  "SCHW": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 94.04,
+    "rs": 30,
+    "pivot": 94.95
   },
   "TTWO": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 210.01,
+    "pris": 209.97,
     "rs": 29,
     "pivot": NaN
   },
-  "TWLO": {
+  "CI": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 168.91,
+    "pris": 260.63,
     "rs": 28,
     "pivot": NaN
   },
@@ -2499,215 +2515,215 @@
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 95.77,
+    "pris": 96.58,
+    "rs": 28,
+    "pivot": NaN
+  },
+  "UAL": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 106.51,
+    "rs": 28,
+    "pivot": 109.64
+  },
+  "JPM": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 305.93,
     "rs": 27,
+    "pivot": NaN
+  },
+  "MAA": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 118.34,
+    "rs": 27,
+    "pivot": 119.15
+  },
+  "QCOM": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 165.15,
+    "rs": 26,
+    "pivot": NaN
+  },
+  "TROW": {
+    "score": 3,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 94.02,
+    "rs": 25,
     "pivot": NaN
   },
   "AXON": {
     "score": 3,
     "oppfyller": false,
     "status": "🟢",
-    "pris": 440.81,
-    "rs": 26,
+    "pris": 445.76,
+    "rs": 21,
     "pivot": 439.8
-  },
-  "TROW": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 94.13,
-    "rs": 26,
-    "pivot": NaN
-  },
-  "JPM": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 304.23,
-    "rs": 25,
-    "pivot": NaN
-  },
-  "CI": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 254.72,
-    "rs": 24,
-    "pivot": NaN
-  },
-  "SCHW": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 92.78,
-    "rs": 24,
-    "pivot": 94.95
   },
   "ROST": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 199.29,
-    "rs": 22,
+    "pris": 196.3,
+    "rs": 19,
     "pivot": NaN
   },
   "INTC": {
     "score": 3,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 58.8,
-    "rs": 15,
-    "pivot": NaN
-  },
-  "COHR": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 293.34,
-    "rs": 59,
+    "pris": 59.2,
+    "rs": 16,
     "pivot": NaN
   },
   "FERG": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 239.33,
-    "rs": 59,
+    "pris": 238.86,
+    "rs": 54,
     "pivot": NaN
   },
   "WMT": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 121.78,
-    "rs": 58,
+    "pris": 121.66,
+    "rs": 53,
     "pivot": 131.82
   },
   "LITE": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 691.19,
-    "rs": 56,
+    "pris": 688.78,
+    "rs": 51,
     "pivot": NaN
+  },
+  "HII": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "🟡",
+    "pris": 317.98,
+    "rs": 50,
+    "pivot": 315.33
   },
   "XEL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 77.96,
-    "rs": 51,
+    "pris": 78.22,
+    "rs": 50,
+    "pivot": NaN
+  },
+  "CTSH": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 60.24,
+    "rs": 48,
     "pivot": NaN
   },
   "EIX": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 63.7,
-    "rs": 50,
-    "pivot": NaN
+    "pris": 63.65,
+    "rs": 48,
+    "pivot": 65.29
   },
-  "HD": {
+  "NOC": {
     "score": 2,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 332.2,
-    "rs": 49,
-    "pivot": 360.07
+    "status": "🟢",
+    "pris": 566.83,
+    "rs": 46,
+    "pivot": 555.55
   },
   "SO": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 91.78,
-    "rs": 47,
+    "pris": 92.14,
+    "rs": 46,
     "pivot": 94.94
   },
   "AEE": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 106.72,
-    "rs": 46,
+    "pris": 107.18,
+    "rs": 45,
     "pivot": 115.31
   },
   "LNT": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 69.33,
+    "pris": 69.59,
     "rs": 45,
     "pivot": 75.12
-  },
-  "LOW": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 218.2,
-    "rs": 45,
-    "pivot": 235.0
-  },
-  "CTSH": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 59.71,
-    "rs": 44,
-    "pivot": NaN
   },
   "ETR": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 103.16,
+    "pris": 103.65,
     "rs": 44,
     "pivot": 112.3
   },
-  "SYY": {
+  "ES": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 78.66,
-    "rs": 41,
-    "pivot": NaN
+    "pris": 68.85,
+    "rs": 43,
+    "pivot": 73.05
   },
   "O": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 58.14,
-    "rs": 39,
+    "pris": 58.23,
+    "rs": 40,
     "pivot": 59.81
-  },
-  "PEP": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 139.37,
-    "rs": 38,
-    "pivot": 143.88
-  },
-  "LUV": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 42.18,
-    "rs": 37,
-    "pivot": NaN
   },
   "JKHY": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 152.39,
-    "rs": 36,
+    "pris": 151.36,
+    "rs": 38,
     "pivot": 185.02
+  },
+  "LUV": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 42.2,
+    "rs": 36,
+    "pivot": NaN
   },
   "PCG": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 14.72,
+    "pris": 14.69,
+    "rs": 36,
+    "pivot": NaN
+  },
+  "SYY": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 77.07,
     "rs": 36,
     "pivot": NaN
   },
@@ -2715,175 +2731,167 @@
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 545.24,
-    "rs": 35,
-    "pivot": 569.98
-  },
-  "JBHT": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 220.74,
+    "pris": 547.21,
     "rs": 34,
-    "pivot": 233.96
-  },
-  "PEG": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 73.47,
-    "rs": 33,
-    "pivot": 75.72
+    "pivot": 569.98
   },
   "CEG": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 273.67,
-    "rs": 32,
+    "pris": 280.73,
+    "rs": 33,
     "pivot": NaN
-  },
-  "ROK": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 398.15,
-    "rs": 32,
-    "pivot": NaN
-  },
-  "L": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 103.13,
-    "rs": 31,
-    "pivot": 111.82
-  },
-  "PLD": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "🟡",
-    "pris": 128.86,
-    "rs": 31,
-    "pivot": 128.61
   },
   "RJF": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 151.6,
+    "pris": 152.81,
+    "rs": 33,
+    "pivot": NaN
+  },
+  "PEG": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 73.77,
+    "rs": 32,
+    "pivot": 75.72
+  },
+  "ISRG": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 429.9,
     "rs": 31,
     "pivot": NaN
+  },
+  "JBHT": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 220.78,
+    "rs": 31,
+    "pivot": 233.96
+  },
+  "L": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 103.92,
+    "rs": 31,
+    "pivot": 111.82
+  },
+  "ROK": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 398.02,
+    "rs": 31,
+    "pivot": NaN
+  },
+  "FANG": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 171.13,
+    "rs": 30,
+    "pivot": 186.08
   },
   "CPT": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 96.89,
-    "rs": 30,
+    "pris": 97.73,
+    "rs": 29,
     "pivot": 99.11
   },
-  "TJX": {
+  "F": {
     "score": 2,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 140.01,
-    "rs": 30,
-    "pivot": 147.44
-  },
-  "T": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 23.62,
+    "status": "🟡",
+    "pris": 12.5,
     "rs": 29,
-    "pivot": 23.48
+    "pivot": 12.38
+  },
+  "PLD": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "🟡",
+    "pris": 128.76,
+    "rs": 28,
+    "pivot": 128.61
   },
   "CBRE": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 134.67,
-    "rs": 28,
+    "pris": 135.37,
+    "rs": 27,
     "pivot": 144.5
   },
-  "PHM": {
+  "T": {
     "score": 2,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 113.96,
-    "rs": 28,
-    "pivot": 139.87
+    "status": "🟢",
+    "pris": 23.57,
+    "rs": 27,
+    "pivot": 23.48
   },
   "CVS": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 79.01,
-    "rs": 27,
+    "pris": 79.11,
+    "rs": 26,
     "pivot": 90.71
   },
   "GEV": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 817.66,
-    "rs": 27,
-    "pivot": NaN
-  },
-  "MAA": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 117.0,
-    "rs": 27,
-    "pivot": 119.15
-  },
-  "FANG": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 169.85,
-    "rs": 25,
-    "pivot": 186.08
-  },
-  "FITB": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 46.53,
-    "rs": 25,
+    "pris": 822.17,
+    "rs": 26,
     "pivot": NaN
   },
   "USB": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 52.4,
-    "rs": 25,
+    "pris": 52.62,
+    "rs": 26,
     "pivot": 62.56
+  },
+  "HUBB": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 440.11,
+    "rs": 24,
+    "pivot": NaN
   },
   "SNA": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 340.58,
+    "pris": 344.03,
     "rs": 24,
     "pivot": 375.13
   },
-  "AXP": {
+  "CSGP": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 302.22,
+    "pris": 33.13,
     "rs": 23,
-    "pivot": 343.89
+    "pivot": 35.0
   },
-  "VST": {
+  "FITB": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 139.86,
+    "pris": 46.69,
     "rs": 23,
     "pivot": NaN
   },
@@ -2891,128 +2899,168 @@
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 78.4,
+    "pris": 78.25,
+    "rs": 23,
+    "pivot": NaN
+  },
+  "AXP": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 299.53,
+    "rs": 22,
+    "pivot": 343.89
+  },
+  "KKR": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 93.78,
     "rs": 22,
     "pivot": NaN
   },
-  "DHI": {
+  "TMUS": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 130.6,
-    "rs": 20,
+    "pris": 168.55,
+    "rs": 22,
+    "pivot": 173.78
+  },
+  "APO": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 116.02,
+    "rs": 21,
     "pivot": NaN
   },
-  "KLAC": {
+  "PHM": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 152.82,
+    "pris": 112.0,
     "rs": 20,
-    "pivot": NaN
+    "pivot": 139.87
   },
   "PNC": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 199.09,
-    "rs": 19,
+    "pris": 200.17,
+    "rs": 20,
     "pivot": 239.59
   },
   "EXPE": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 234.95,
+    "pris": 236.78,
     "rs": 18,
-    "pivot": NaN
-  },
-  "APO": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 114.12,
-    "rs": 17,
     "pivot": NaN
   },
   "GL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 138.4,
-    "rs": 17,
+    "pris": 140.37,
+    "rs": 18,
     "pivot": 164.89
   },
-  "WSM": {
+  "DHI": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 182.16,
-    "rs": 17,
+    "pris": 128.23,
+    "rs": 16,
     "pivot": NaN
   },
   "TFC": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 42.1,
+    "pris": 41.87,
     "rs": 16,
     "pivot": 51.72
   },
-  "MGM": {
+  "CIEN": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 33.56,
+    "pris": 293.56,
     "rs": 14,
-    "pivot": 35.5
+    "pivot": NaN
   },
   "NRG": {
     "score": 2,
     "oppfyller": false,
     "status": "🟡",
-    "pris": 107.15,
-    "rs": 13,
+    "pris": 109.08,
+    "rs": 14,
     "pivot": 99.94
   },
-  "AMAT": {
+  "FIX": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 328.26,
-    "rs": 10,
+    "pris": 1217.41,
+    "rs": 13,
+    "pivot": NaN
+  },
+  "WSM": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 181.63,
+    "rs": 13,
+    "pivot": NaN
+  },
+  "MGM": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 33.13,
+    "rs": 11,
+    "pivot": 35.5
+  },
+  "SMCI": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 26.45,
+    "rs": 11,
     "pivot": NaN
   },
   "SKYD": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 8.35,
-    "rs": 10,
-    "pivot": NaN
-  },
-  "SMCI": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 26.06,
-    "rs": 10,
-    "pivot": NaN
-  },
-  "CRM": {
-    "score": 2,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 157.66,
-    "rs": 6,
+    "pris": 8.44,
+    "rs": 9,
     "pivot": NaN
   },
   "ORCL": {
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 120.46,
+    "pris": 120.98,
+    "rs": 6,
+    "pivot": NaN
+  },
+  "CRM": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 155.35,
     "rs": 5,
+    "pivot": NaN
+  },
+  "RDDT": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 113.44,
+    "rs": 3,
     "pivot": NaN
   },
   "CTVA": {
@@ -3027,111 +3075,103 @@
     "score": 2,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 92.32,
+    "pris": 91.85,
     "rs": 1,
+    "pivot": NaN
+  },
+  "AEP": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 124.05,
+    "rs": 41,
+    "pivot": 130.66
+  },
+  "NI": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 42.91,
+    "rs": 41,
+    "pivot": 46.34
+  },
+  "CNP": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 39.88,
+    "rs": 40,
+    "pivot": 41.23
+  },
+  "ECHO": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 102.12,
+    "rs": 40,
     "pivot": NaN
   },
   "STZ": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 136.55,
-    "rs": 46,
+    "pris": 132.95,
+    "rs": 40,
     "pivot": 149.43
-  },
-  "AEP": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 124.0,
-    "rs": 42,
-    "pivot": 130.66
   },
   "DTE": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 134.67,
-    "rs": 41,
+    "pris": 133.11,
+    "rs": 39,
     "pivot": 141.3
-  },
-  "HII": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 308.5,
-    "rs": 40,
-    "pivot": 315.33
-  },
-  "ECHO": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 102.04,
-    "rs": 39,
-    "pivot": NaN
-  },
-  "NOC": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "🟢",
-    "pris": 560.67,
-    "rs": 39,
-    "pivot": 555.55
-  },
-  "CNP": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 39.77,
-    "rs": 38,
-    "pivot": 41.23
-  },
-  "NI": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 42.67,
-    "rs": 37,
-    "pivot": 46.34
-  },
-  "ORLY": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 86.23,
-    "rs": 37,
-    "pivot": 93.75
-  },
-  "REG": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 72.72,
-    "rs": 37,
-    "pivot": 77.99
   },
   "CMS": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 68.92,
-    "rs": 36,
+    "pris": 69.1,
+    "rs": 38,
     "pivot": 71.77
   },
   "NEE": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 82.24,
-    "rs": 36,
+    "pris": 82.23,
+    "rs": 37,
     "pivot": 89.38
+  },
+  "Q": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 114.5,
+    "rs": 37,
+    "pivot": NaN
+  },
+  "REG": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 72.56,
+    "rs": 37,
+    "pivot": 77.99
+  },
+  "LHX": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 272.31,
+    "rs": 36,
+    "pivot": 278.4
   },
   "DOV": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 198.11,
+    "pris": 197.36,
     "rs": 35,
     "pivot": NaN
   },
@@ -3139,7 +3179,7 @@
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 43.43,
+    "pris": 43.38,
     "rs": 35,
     "pivot": 46.47
   },
@@ -3147,31 +3187,23 @@
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 106.12,
+    "pris": 106.69,
     "rs": 35,
     "pivot": NaN
   },
-  "DLR": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "🟡",
-    "pris": 172.85,
-    "rs": 34,
-    "pivot": 171.04
-  },
-  "ADSK": {
+  "ORLY": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 222.76,
-    "rs": 33,
-    "pivot": NaN
+    "pris": 86.64,
+    "rs": 34,
+    "pivot": 93.75
   },
   "ATO": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 162.99,
+    "pris": 163.48,
     "rs": 33,
     "pivot": 180.33
   },
@@ -3179,183 +3211,191 @@
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 44.68,
+    "pris": 44.9,
     "rs": 33,
     "pivot": 48.01
   },
-  "AZO": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 2929.2,
-    "rs": 31,
-    "pivot": 3359.0
-  },
-  "TSCO": {
+  "DLR": {
     "score": 1,
     "oppfyller": false,
     "status": "🟡",
-    "pris": 35.46,
-    "rs": 31,
-    "pivot": 35.03
+    "pris": 172.42,
+    "rs": 32,
+    "pivot": 171.04
   },
-  "OXY": {
+  "PEP": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 50.14,
+    "pris": 136.83,
+    "rs": 31,
+    "pivot": 143.88
+  },
+  "SLB": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 45.76,
+    "rs": 30,
+    "pivot": 51.38
+  },
+  "TPR": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 123.14,
+    "rs": 30,
+    "pivot": NaN
+  },
+  "DVN": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 42.06,
     "rs": 29,
-    "pivot": 58.73
+    "pivot": 46.76
+  },
+  "TXT": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 80.27,
+    "rs": 29,
+    "pivot": 84.7
+  },
+  "SYK": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 291.46,
+    "rs": 28,
+    "pivot": NaN
+  },
+  "HIG": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 125.59,
+    "rs": 27,
+    "pivot": 140.64
   },
   "PPL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
     "pris": 32.83,
-    "rs": 29,
+    "rs": 27,
     "pivot": 36.51
   },
-  "LHX": {
+  "AZO": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 264.01,
-    "rs": 28,
-    "pivot": 278.4
-  },
-  "EME": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 687.22,
+    "pris": 2932.51,
     "rs": 26,
-    "pivot": 705.93
-  },
-  "HIG": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 124.31,
-    "rs": 26,
-    "pivot": 140.64
-  },
-  "TXT": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 78.66,
-    "rs": 24,
-    "pivot": 84.7
-  },
-  "HUBB": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 435.4,
-    "rs": 23,
-    "pivot": NaN
+    "pivot": 3359.0
   },
   "DASH": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 171.67,
-    "rs": 22,
+    "pris": 175.56,
+    "rs": 25,
     "pivot": 181.77
   },
-  "DVN": {
+  "EME": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 40.93,
-    "rs": 22,
-    "pivot": 46.76
+    "pris": 690.3,
+    "rs": 24,
+    "pivot": 705.93
   },
-  "SW": {
+  "ZTS": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 38.15,
-    "rs": 22,
-    "pivot": NaN
-  },
-  "TT": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 396.3,
-    "rs": 22,
-    "pivot": 428.96
-  },
-  "F": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 11.86,
-    "rs": 21,
-    "pivot": 12.38
+    "pris": 81.68,
+    "rs": 24,
+    "pivot": 86.58
   },
   "MOS": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 21.41,
-    "rs": 21,
+    "pris": 21.98,
+    "rs": 23,
     "pivot": 22.31
+  },
+  "TJX": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 136.33,
+    "rs": 23,
+    "pivot": 147.44
+  },
+  "BX": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 115.61,
+    "rs": 22,
+    "pivot": 127.67
+  },
+  "PNR": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 65.63,
+    "rs": 22,
+    "pivot": 72.87
+  },
+  "TT": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 395.77,
+    "rs": 21,
+    "pivot": 428.96
   },
   "VICI": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 23.48,
-    "rs": 21,
+    "pris": 23.52,
+    "rs": 20,
     "pivot": 25.73
   },
   "SRE": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 78.0,
-    "rs": 20,
+    "pris": 78.05,
+    "rs": 19,
     "pivot": 81.97
   },
-  "BX": {
+  "SW": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 113.67,
-    "rs": 19,
-    "pivot": 127.67
-  },
-  "KKR": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 92.24,
+    "pris": 38.12,
     "rs": 19,
     "pivot": NaN
   },
-  "TMUS": {
+  "CHRW": {
     "score": 1,
     "oppfyller": false,
-    "status": "⚪",
-    "pris": 164.96,
-    "rs": 19,
-    "pivot": 173.78
-  },
-  "CIEN": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 293.31,
+    "status": "🟡",
+    "pris": 144.15,
     "rs": 18,
-    "pivot": NaN
+    "pivot": 138.31
   },
   "ROL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 37.21,
+    "pris": 37.8,
     "rs": 18,
     "pivot": 39.5
   },
@@ -3363,7 +3403,7 @@
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 110.44,
+    "pris": 110.65,
     "rs": 17,
     "pivot": NaN
   },
@@ -3371,47 +3411,39 @@
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 822.92,
+    "pris": 820.7,
     "rs": 17,
-    "pivot": NaN
-  },
-  "CHRW": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "🟡",
-    "pris": 143.14,
-    "rs": 16,
-    "pivot": 138.31
-  },
-  "MCHP": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 64.51,
-    "rs": 16,
     "pivot": NaN
   },
   "MS": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 168.21,
-    "rs": 16,
+    "pris": 168.4,
+    "rs": 17,
     "pivot": NaN
+  },
+  "CFG": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 54.95,
+    "rs": 16,
+    "pivot": 67.6
   },
   "RF": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 24.13,
+    "pris": 24.09,
     "rs": 16,
     "pivot": 29.44
   },
-  "FIX": {
+  "ETN": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 1217.38,
+    "pris": 337.04,
     "rs": 15,
     "pivot": NaN
   },
@@ -3419,23 +3451,31 @@
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 188.84,
+    "pris": 188.05,
     "rs": 15,
     "pivot": NaN
   },
-  "CFG": {
+  "BAC": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 54.71,
+    "pris": 46.9,
     "rs": 14,
-    "pivot": 67.6
+    "pivot": 53.03
   },
-  "ETN": {
+  "KEY": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 335.34,
+    "pris": 17.98,
+    "rs": 14,
+    "pivot": 21.9
+  },
+  "KLAC": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 147.04,
     "rs": 14,
     "pivot": NaN
   },
@@ -3444,158 +3484,126 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 61.51,
-    "rs": 13,
+    "rs": 12,
     "pivot": 72.86
-  },
-  "GOOGL": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 282.49,
-    "rs": 13,
-    "pivot": 304.73
-  },
-  "KEY": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 17.91,
-    "rs": 13,
-    "pivot": 21.9
-  },
-  "BAC": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 46.56,
-    "rs": 12,
-    "pivot": 53.03
-  },
-  "GOOG": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 278.61,
-    "rs": 12,
-    "pivot": 301.38
-  },
-  "WYNN": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 81.77,
-    "rs": 12,
-    "pivot": 89.63
-  },
-  "BSX": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 45.01,
-    "rs": 11,
-    "pivot": 45.7
-  },
-  "COF": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 170.95,
-    "rs": 11,
-    "pivot": NaN
   },
   "FCX": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 50.89,
-    "rs": 11,
+    "pris": 51.53,
+    "rs": 12,
     "pivot": NaN
   },
   "HRL": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 18.31,
-    "rs": 11,
+    "pris": 18.41,
+    "rs": 12,
     "pivot": NaN
   },
   "SYF": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 62.54,
-    "rs": 11,
+    "pris": 62.67,
+    "rs": 12,
     "pivot": 77.41
   },
-  "GLW": {
+  "COF": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 111.62,
-    "rs": 10,
+    "pris": 170.37,
+    "rs": 11,
     "pivot": NaN
+  },
+  "WYNN": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 81.34,
+    "rs": 11,
+    "pivot": 89.63
+  },
+  "BSX": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 45.54,
+    "rs": 10,
+    "pivot": 45.7
   },
   "HBAN": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 13.23,
-    "rs": 8,
+    "pris": 13.34,
+    "rs": 9,
     "pivot": 16.48
+  },
+  "AMAT": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 317.75,
+    "rs": 8,
+    "pivot": NaN
+  },
+  "GLW": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 110.73,
+    "rs": 8,
+    "pivot": NaN
   },
   "IP": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 29.15,
-    "rs": 8,
+    "pris": 28.82,
+    "rs": 7,
     "pivot": NaN
   },
-  "LRCX": {
+  "NFLX": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "🟡",
+    "pris": 63.07,
+    "rs": 7,
+    "pivot": 61.9
+  },
+  "ARE": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 197.18,
-    "rs": 7,
+    "pris": 39.38,
+    "rs": 6,
     "pivot": NaN
   },
   "TER": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 245.48,
-    "rs": 7,
-    "pivot": NaN
-  },
-  "ARE": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 38.42,
+    "pris": 244.31,
     "rs": 6,
     "pivot": NaN
   },
-  "CAT": {
+  "LRCX": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 571.11,
-    "rs": 6,
-    "pivot": 604.67
+    "pris": 191.13,
+    "rs": 5,
+    "pivot": NaN
   },
   "APH": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 78.62,
-    "rs": 4,
-    "pivot": NaN
-  },
-  "NVDA": {
-    "score": 1,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 141.22,
+    "pris": 79.21,
     "rs": 4,
     "pivot": NaN
   },
@@ -3603,177 +3611,169 @@
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 149.51,
-    "rs": 3,
+    "pris": 153.15,
+    "rs": 4,
     "pivot": NaN
   },
   "HOOD": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 73.14,
-    "rs": 3,
+    "pris": 75.05,
+    "rs": 4,
+    "pivot": NaN
+  },
+  "NVDA": {
+    "score": 1,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 141.44,
+    "rs": 4,
     "pivot": NaN
   },
   "NOW": {
     "score": 1,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 79.49,
+    "pris": 78.59,
     "rs": 3,
     "pivot": 147.57
+  },
+  "LOW": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 215.68,
+    "rs": 39,
+    "pivot": 235.0
   },
   "AOS": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 60.86,
-    "rs": 39,
+    "pris": 60.45,
+    "rs": 36,
     "pivot": 68.12
   },
   "EFX": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 167.61,
-    "rs": 34,
+    "pris": 168.62,
+    "rs": 35,
     "pivot": 196.4
   },
-  "SLB": {
+  "ADSK": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 44.82,
-    "rs": 30,
-    "pivot": 51.38
-  },
-  "TPR": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 121.13,
-    "rs": 30,
+    "pris": 215.97,
+    "rs": 25,
     "pivot": NaN
   },
-  "SYK": {
+  "OTIS": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 290.35,
-    "rs": 28,
-    "pivot": NaN
+    "pris": 69.71,
+    "rs": 25,
+    "pivot": 80.72
+  },
+  "TSCO": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 34.66,
+    "rs": 25,
+    "pivot": 35.03
   },
   "FISV": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 48.97,
-    "rs": 27,
-    "pivot": NaN
-  },
-  "ISRG": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 417.49,
-    "rs": 27,
-    "pivot": NaN
-  },
-  "HSY": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 168.76,
-    "rs": 26,
+    "pris": 48.72,
+    "rs": 24,
     "pivot": NaN
   },
   "ODFL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 168.94,
-    "rs": 25,
+    "pris": 169.46,
+    "rs": 22,
     "pivot": 176.86
-  },
-  "ZTS": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 80.33,
-    "rs": 24,
-    "pivot": 86.58
-  },
-  "OTIS": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 68.69,
-    "rs": 23,
-    "pivot": 80.72
-  },
-  "TRMB": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 56.39,
-    "rs": 23,
-    "pivot": NaN
-  },
-  "MKC": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 47.18,
-    "rs": 21,
-    "pivot": 50.61
-  },
-  "PNR": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 64.69,
-    "rs": 21,
-    "pivot": 72.87
-  },
-  "COO": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 58.03,
-    "rs": 20,
-    "pivot": 62.8
-  },
-  "PCAR": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 103.61,
-    "rs": 20,
-    "pivot": 108.85
-  },
-  "ALGN": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 144.48,
-    "rs": 19,
-    "pivot": 177.04
   },
   "DOW": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 25.62,
-    "rs": 18,
+    "pris": 26.11,
+    "rs": 21,
+    "pivot": NaN
+  },
+  "HSY": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 167.93,
+    "rs": 21,
     "pivot": NaN
   },
   "HAL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 29.4,
-    "rs": 18,
+    "pris": 30.06,
+    "rs": 20,
     "pivot": 33.62
+  },
+  "TRMB": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 56.29,
+    "rs": 20,
+    "pivot": NaN
+  },
+  "COO": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 57.99,
+    "rs": 19,
+    "pivot": 62.8
+  },
+  "PCAR": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 103.51,
+    "rs": 19,
+    "pivot": 108.85
+  },
+  "ALGN": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 145.55,
+    "rs": 18,
+    "pivot": 177.04
+  },
+  "GOOGL": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 290.16,
+    "rs": 17,
+    "pivot": 304.73
+  },
+  "MCHP": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 64.93,
+    "rs": 17,
+    "pivot": NaN
   },
   "TAP": {
     "score": 0,
@@ -3783,43 +3783,35 @@
     "rs": 17,
     "pivot": NaN
   },
-  "EQT": {
+  "BKR": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 46.93,
+    "pris": 48.08,
     "rs": 15,
     "pivot": NaN
   },
-  "EXE": {
+  "GOOG": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 83.0,
+    "pris": 285.87,
     "rs": 15,
-    "pivot": 89.09
+    "pivot": 301.38
+  },
+  "MKC": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 45.56,
+    "rs": 15,
+    "pivot": 50.61
   },
   "BKNG": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 153.22,
-    "rs": 14,
-    "pivot": NaN
-  },
-  "CSGP": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 30.46,
-    "rs": 14,
-    "pivot": 35.0
-  },
-  "CARR": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 49.19,
+    "pris": 151.25,
     "rs": 13,
     "pivot": NaN
   },
@@ -3827,39 +3819,79 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 85.83,
+    "pris": 87.12,
     "rs": 13,
     "pivot": 99.75
   },
-  "BKR": {
+  "EQT": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 47.2,
-    "rs": 12,
+    "pris": 46.35,
+    "rs": 13,
     "pivot": NaN
   },
-  "WY": {
+  "EXE": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 18.98,
+    "pris": 81.83,
+    "rs": 13,
+    "pivot": 89.09
+  },
+  "CARR": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 49.47,
     "rs": 12,
-    "pivot": 22.25
+    "pivot": NaN
   },
   "LYB": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 46.99,
+    "pris": 47.3,
+    "rs": 11,
+    "pivot": NaN
+  },
+  "PODD": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 142.37,
     "rs": 10,
     "pivot": NaN
+  },
+  "UBER": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 60.42,
+    "rs": 10,
+    "pivot": 72.5
+  },
+  "VRT": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 195.08,
+    "rs": 10,
+    "pivot": NaN
+  },
+  "XYL": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 96.11,
+    "rs": 10,
+    "pivot": 102.86
   },
   "ADBE": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 205.09,
+    "pris": 202.61,
     "rs": 9,
     "pivot": 251.34
   },
@@ -3867,47 +3899,39 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 75.7,
+    "pris": 75.68,
     "rs": 9,
+    "pivot": NaN
+  },
+  "WY": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 18.72,
+    "rs": 9,
+    "pivot": 22.25
+  },
+  "BG": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 87.5,
+    "rs": 8,
     "pivot": NaN
   },
   "GIS": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 29.93,
-    "rs": 9,
+    "pris": 30.07,
+    "rs": 8,
     "pivot": 37.02
   },
-  "VRT": {
+  "INTU": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 191.81,
-    "rs": 9,
-    "pivot": NaN
-  },
-  "XYL": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 94.58,
-    "rs": 9,
-    "pivot": 102.86
-  },
-  "BG": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 87.03,
-    "rs": 8,
-    "pivot": NaN
-  },
-  "PODD": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 137.76,
+    "pris": 276.47,
     "rs": 8,
     "pivot": NaN
   },
@@ -3919,59 +3943,67 @@
     "rs": 8,
     "pivot": NaN
   },
-  "UBER": {
+  "BA": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 59.83,
-    "rs": 8,
-    "pivot": 72.5
+    "pris": 161.18,
+    "rs": 7,
+    "pivot": 179.19
   },
   "CMI": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 433.24,
+    "pris": 440.11,
     "rs": 7,
     "pivot": 462.07
-  },
-  "INTU": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 277.76,
-    "rs": 7,
-    "pivot": NaN
   },
   "LII": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 345.82,
+    "pris": 348.0,
     "rs": 7,
     "pivot": 357.42
   },
-  "BA": {
+  "CAT": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 156.34,
+    "pris": 581.44,
     "rs": 6,
-    "pivot": 179.19
+    "pivot": 604.67
   },
-  "NFLX": {
+  "TPL": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 61.53,
+    "pris": 276.13,
     "rs": 6,
-    "pivot": 61.9
+    "pivot": NaN
   },
   "LVS": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 35.28,
+    "pris": 35.58,
+    "rs": 5,
+    "pivot": NaN
+  },
+  "NKE": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 32.39,
+    "rs": 5,
+    "pivot": NaN
+  },
+  "NVR": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 4834.72,
     "rs": 5,
     "pivot": NaN
   },
@@ -3979,55 +4011,15 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 44.3,
-    "rs": 5,
+    "pris": 43.57,
+    "rs": 4,
     "pivot": 47.33
-  },
-  "NVR": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 4857.2,
-    "rs": 5,
-    "pivot": NaN
-  },
-  "TPL": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 272.98,
-    "rs": 5,
-    "pivot": NaN
-  },
-  "LEN": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 64.02,
-    "rs": 4,
-    "pivot": NaN
-  },
-  "LULU": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 90.66,
-    "rs": 4,
-    "pivot": 104.24
-  },
-  "NKE": {
-    "score": 0,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 31.75,
-    "rs": 4,
-    "pivot": NaN
   },
   "APTV": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 36.25,
+    "pris": 37.59,
     "rs": 3,
     "pivot": NaN
   },
@@ -4039,19 +4031,27 @@
     "rs": 3,
     "pivot": 76.8
   },
-  "RDDT": {
+  "LEN": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 107.84,
+    "pris": 62.88,
     "rs": 3,
     "pivot": NaN
+  },
+  "LULU": {
+    "score": 0,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 89.94,
+    "rs": 3,
+    "pivot": 104.24
   },
   "ALB": {
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 81.28,
+    "pris": 84.24,
     "rs": 2,
     "pivot": NaN
   },
@@ -4059,7 +4059,7 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 93.67,
+    "pris": 96.83,
     "rs": 2,
     "pivot": NaN
   },
@@ -4067,7 +4067,7 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 633.16,
+    "pris": 614.04,
     "rs": 2,
     "pivot": NaN
   },
@@ -4075,7 +4075,7 @@
     "score": 0,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 24.19,
+    "pris": 24.55,
     "rs": 2,
     "pivot": NaN
   },
