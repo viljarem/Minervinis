@@ -122,10 +122,10 @@
   "NUE": {
     "score": 7,
     "oppfyller": true,
-    "status": "⚪",
+    "status": "🟡",
     "pris": 273.97,
     "rs": 95,
-    "pivot": 274.3
+    "pivot": 273.73
   },
   "PSX": {
     "score": 7,
@@ -211,7 +211,7 @@
     "score": 7,
     "oppfyller": true,
     "status": "🔵",
-    "pris": 232.51,
+    "pris": 232.52,
     "rs": 93,
     "pivot": 223.47
   },
@@ -1261,7 +1261,7 @@
     "status": "⚪",
     "pris": 1383.47,
     "rs": 78,
-    "pivot": 1464.0
+    "pivot": 1461.92
   },
   "CASY": {
     "score": 5,
@@ -1533,7 +1533,7 @@
     "status": "⚪",
     "pris": 89.39,
     "rs": 57,
-    "pivot": NaN
+    "pivot": 91.64
   },
   "ACGL": {
     "score": 5,
@@ -1597,7 +1597,7 @@
     "status": "⚪",
     "pris": 615.51,
     "rs": 52,
-    "pivot": 678.5
+    "pivot": 676.66
   },
   "AES": {
     "score": 5,
@@ -1715,7 +1715,7 @@
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 27.27,
+    "pris": 27.28,
     "rs": 71,
     "pivot": NaN
   },
@@ -2123,7 +2123,7 @@
     "score": 4,
     "oppfyller": false,
     "status": "⚪",
-    "pris": 85.96,
+    "pris": 85.97,
     "rs": 30,
     "pivot": NaN
   },
@@ -2503,14 +2503,6 @@
     "rs": 24,
     "pivot": NaN
   },
-  "USB": {
-    "score": 3,
-    "oppfyller": false,
-    "status": "⚪",
-    "pris": 51.65,
-    "rs": 22,
-    "pivot": NaN
-  },
   "TWLO": {
     "score": 3,
     "oppfyller": false,
@@ -2884,6 +2876,14 @@
     "oppfyller": false,
     "status": "⚪",
     "pris": 45.76,
+    "rs": 22,
+    "pivot": NaN
+  },
+  "USB": {
+    "score": 2,
+    "oppfyller": false,
+    "status": "⚪",
+    "pris": 51.65,
     "rs": 22,
     "pivot": NaN
   },
